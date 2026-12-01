@@ -8,12 +8,26 @@
     <meta name="description" content="Senior iOS Developer with 4.5+ years of experience building Swift, UIKit, and SwiftUI apps, scalable architecture, API integrations, and reliable production releases.">
     <!-- Favicon -->
     <link href="img/favicon.ico" rel="icon">
+    <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link rel="canonical" href="https://arjav208.github.io/">
+    <meta name="author" content="Arjav Prajapati">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arjav Prajapati">
+    <meta property="og:title" content="Arjav Prajapati · Senior iOS Developer">
+    <meta property="og:description" content="Senior iOS Developer with 4.5+ years of experience building Swift, UIKit, and SwiftUI apps. 16 apps and products shipped.">
+    <meta property="og:url" content="https://arjav208.github.io/">
+    <meta property="og:image" content="https://arjav208.github.io/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Arjav Prajapati · Senior iOS Developer">
+    <meta name="twitter:description" content="Swift, SwiftUI and UIKit apps, scalable architecture and reliable App Store releases.">
+    <meta name="twitter:image" content="https://arjav208.github.io/img/og-image.jpg">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Arjav Prajapati","jobTitle":"Senior iOS Developer","url":"https://arjav208.github.io/","sameAs":["https://www.linkedin.com/in/arjav-prajapati-3535a2181/","https://github.com/arjav208/"],"address":{"@type":"PostalAddress","addressLocality":"Ahmedabad","addressCountry":"IN"}}</script>
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
     <!-- Libraries Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet">
@@ -34,178 +48,311 @@
     </div>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5">
-        <a href="index.html" class="navbar-brand d-block d-lg-none">
-            <h1 class="text-primary fw-bold m-0">Arjav</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse justify-content-between py-4 py-lg-0" id="navbarCollapse">
-            <div class="navbar-nav ms-auto py-0">
-                <a href="#home" class="nav-item nav-link active">Home</a>
-                <a href="#about" class="nav-item nav-link">About</a>
-                <a href="#skill" class="nav-item nav-link">Skills</a>
-                <a href="#service" class="nav-item nav-link">Expertise</a>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top site-nav" aria-label="Main navigation">
+        <div class="container">
+            <span class="nav-side d-none d-lg-block" aria-hidden="true"></span>
+            <button type="button" class="navbar-toggler ms-auto" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarCollapse">
+                <div class="navbar-nav">
+                    <a href="#home" class="nav-item nav-link active">Home</a>
+                    <a href="#about" class="nav-item nav-link">About</a>
+                    <a href="#skill" class="nav-item nav-link">Skills</a>
+                    <a href="#service" class="nav-item nav-link">Expertise</a>
+                    <a href="#project" class="nav-item nav-link">Projects</a>
+                    <a href="case-studies.html" class="nav-item nav-link">Case Studies</a>
+                    <a href="#testimonial" class="nav-item nav-link">Testimonials</a>
+                    <a href="#contact" class="nav-item nav-link">Contact</a>
+                </div>
+                <a href="assets/Arjav_Prajapati_iOS_Developer_Resume.pdf" download class="btn btn-primary nav-cta d-lg-none"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
             </div>
-            <a href="index.html" class="navbar-brand bg-secondary py-3 px-4 mx-3 d-none d-lg-block">
-                <h1 class="text-primary fw-bold m-0">Arjav</h1>
-            </a>
-            <div class="navbar-nav me-auto py-0">
-                <a href="#project" class="nav-item nav-link">Projects</a>
-                <a href="#contact" class="nav-item nav-link">Contact</a>
-            </div>
+            <span class="nav-side nav-side-end d-none d-lg-flex">
+                <a href="assets/Arjav_Prajapati_iOS_Developer_Resume.pdf" download class="btn btn-primary nav-cta"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
+            </span>
         </div>
     </nav>
 
     <!-- Header -->
-    <div class="container-fluid bg-light" id="home">
+    <header class="hero" id="home">
         <div class="container">
-            <div class="row g-4 align-items-center">
-                <div class="col-lg-6 py-6 pb-0 pt-lg-0 wow fadeInLeft" data-wow-delay="0.1s">
-                    <h3 class="text-primary mb-3">Senior iOS Developer</h3>
-                    <h1 class="display-3 mb-3">Arjav Prajapati</h1>
-                    <p class="fs-5 mb-0">I work across product and service engagements, building native iOS apps with Swift, SwiftUI, and UIKit. I partner with teams to turn user and business needs into maintainable, reliable experiences—from architecture through release.</p>
-                    <p class="text-primary fw-semibold mt-3 mb-0">Open to Senior iOS Developer opportunities</p>
-                    <div class="pt-4">
-                        <p class="text-primary fw-semibold mb-2">Here's my CV</p>
-                        <div class="d-flex flex-wrap align-items-center gap-3 cv-actions">
-                            <a href="assets/Arjav_Prajapati_FlowCV_Resume_2026-11-12.pdf" target="_blank" rel="noopener" class="btn cv-action" aria-label="Preview CV" title="Preview CV"><i class="far fa-eye" aria-hidden="true"></i></a>
-                            <a href="assets/Arjav_Prajapati_FlowCV_Resume_2026-11-12.pdf" download class="btn cv-action" aria-label="Download CV" title="Download CV"><i class="fas fa-download" aria-hidden="true"></i></a>
-                            <button type="button" class="btn cv-action" id="copyCvLink" data-cv-url="assets/Arjav_Prajapati_FlowCV_Resume_2026-11-12.pdf" aria-label="Copy CV link" title="Copy CV link"><i class="far fa-copy" aria-hidden="true"></i></button>
-                        </div>
-                        <span id="copyCvStatus" class="small text-muted d-block mt-2" role="status" aria-live="polite"></span>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 wow fadeInLeft" data-wow-delay="0.1s">
+                    <span class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>Open to Senior iOS roles · Remote, hybrid or on-site</span>
+                    <h1 class="hero-title">Arjav Prajapati</h1>
+                    <p class="hero-role">Senior iOS Developer</p>
+                    <p class="hero-rotator" aria-label="Focus areas">Building <span id="rotator" data-words="native iOS apps|live sports experiences|secure fintech flows|scalable SSO platforms">native iOS apps</span></p>
+                    <p class="hero-lead">I build native iOS apps with Swift, SwiftUI and UIKit for sports, fintech and consumer brands. I turn product needs into maintainable, reliable experiences, from architecture through App Store release.</p>
+                    <div class="hero-actions">
+                        <a href="assets/Arjav_Prajapati_iOS_Developer_Resume.pdf" download class="btn btn-primary hero-btn"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
+                        <a href="#contact" class="btn btn-outline-primary hero-btn">Get in touch</a>
+                        <a href="assets/Arjav_Prajapati_iOS_Developer_Resume.pdf" target="_blank" rel="noopener" class="btn cv-action" aria-label="Preview CV" title="Preview CV"><i class="far fa-eye" aria-hidden="true"></i></a>
+                        <button type="button" class="btn cv-action" id="copyCvLink" data-cv-url="assets/Arjav_Prajapati_iOS_Developer_Resume.pdf" aria-label="Copy CV link" title="Copy CV link"><i class="far fa-copy" aria-hidden="true"></i></button>
                     </div>
+                    <span id="copyCvStatus" class="small text-muted d-block mt-2" role="status" aria-live="polite"></span>
+                    <dl class="hero-stats">
+                        <div><dt><span data-count="4.5" data-decimals="1">4.5</span>+</dt><dd>Years in iOS</dd></div>
+                        <div><dt><span data-count="100">100</span>+</dt><dd>Sports brands powered</dd></div>
+                        <div><dt><span data-count="99.8" data-decimals="1">99.8</span>%</dt><dd>Crash-free sessions</dd></div>
+                        <div><dt><span data-count="16">16</span></dt><dd>Apps &amp; products</dd></div>
+                    </dl>
                 </div>
-                <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.3s">
-                    <img class="img-fluid hero-profile-image" src="img/profile.png" alt="Arjav Prajapati">
+                <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.3s">
+                    <div class="hero-visual">
+                        <div class="hero-photo">
+                            <img src="img/profile.webp" alt="Arjav Prajapati" width="1024" height="1385">
+                        </div>
+                        <div class="hero-chip hero-chip-top"><i class="fab fa-swift" aria-hidden="true"></i><span>Swift · SwiftUI · UIKit</span></div>
+                        <div class="hero-chip hero-chip-bottom"><i class="fas fa-shield-alt" aria-hidden="true"></i><span>Cross-app SSO · Secure auth</span></div>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
+    </header>
+
+    <!-- Brands strip -->
+    <section class="brand-strip" aria-label="Brands and organizations I have built apps for">
+        <p class="brand-strip-label">Brands &amp; organizations I've shipped for</p>
+        <div class="brand-marquee">
+            <ul class="brand-track"><li>Team GB</li><li>BNP Paribas Open</li><li>LNB</li><li>Premier Padel</li><li>ISU</li><li>Roar Hunt</li><li>Nike</li><li>IIFL</li><li>5paisa</li><li>Assila Air</li><li>Alokozay</li></ul>
+            <ul class="brand-track" aria-hidden="true"><li>Team GB</li><li>BNP Paribas Open</li><li>LNB</li><li>Premier Padel</li><li>ISU</li><li>Roar Hunt</li><li>Nike</li><li>IIFL</li><li>5paisa</li><li>Assila Air</li><li>Alokozay</li></ul>
+        </div>
+    </section>
+
+    <!-- Proof of impact -->
+    <section class="section impact" id="impact" aria-labelledby="impact-heading">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-eyebrow">Proof of impact</span>
+                <h2 class="section-title" id="impact-heading">Numbers that show the apps <span class="hl">work in the real world</span></h2>
+                <p class="text-muted mb-0">Revenue, user base and stability from apps I've built, taken from App Store Connect, Firebase Crashlytics and Sensor Tower.</p>
+            </div>
+            <div class="impact-grid">
+                <article class="impact-card impact-revenue impact-wide reveal">
+                    <span class="about-orb about-orb-1" aria-hidden="true"></span>
+                    <div class="impact-tag"><i class="fas fa-coins" aria-hidden="true"></i>Revenue generator</div>
+                    <h3>iMote: Universal TV Remote</h3>
+                    <p>A subscription utility app that turns an iPhone into a remote for Android TV, Google TV, Roku, Fire TV, Samsung, LG, Vizio, Sony and TCL, with casting and screen mirroring.</p>
+                    <dl class="impact-figures">
+                        <div><dt>$500K–$1M</dt><dd>Estimated monthly revenue</dd></div>
+                        <div><dt>100K–500K</dt><dd>Estimated monthly downloads</dd></div>
+                        <div><dt>#29</dt><dd>US Top Grossing, Utilities</dd></div>
+                    </dl>
+                    <p class="impact-source">Sensor Tower estimates for November 2026. Approximate, not audited figures.</p>
+                </article>
+                <article class="impact-card reveal" style="--d:100ms">
+                    <div class="impact-tag"><i class="fas fa-users" aria-hidden="true"></i>User base</div>
+                    <h3>LNB: French basketball</h3>
+                    <div class="impact-big"><span data-count="54.4" data-decimals="1">54.4</span>K+</div>
+                    <p class="impact-label">first-time downloads since launch in 2021</p>
+                    <ul class="impact-mini">
+                        <li><strong>35.1K</strong> impressions</li>
+                        <li><strong>3.59K</strong> product page views</li>
+                        <li><strong>11.7%</strong> conversion</li>
+                    </ul>
+                    <p class="impact-source">App Store Connect. Mini stats cover Sep 1 – Nov 29, 2026, when first-time downloads grew 250% on the previous period.</p>
+                </article>
+                <article class="impact-card reveal" style="--d:0ms">
+                    <div class="impact-tag"><i class="fas fa-heartbeat" aria-hidden="true"></i>Stability</div>
+                    <h3>LNB: crash-free sessions</h3>
+                    <div class="impact-ring">
+                        <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="ring-bg" cx="50" cy="50" r="42"></circle><circle class="ring-fg" cx="50" cy="50" r="42" style="--off:0.13"></circle></svg>
+                        <div class="impact-ring-text"><span data-count="99.95" data-decimals="2">99.95</span>%</div>
+                    </div>
+                    <p class="impact-label">49 crashes in 105,195 sessions over 30 days. Crash-free users: 99.56%.</p>
+                    <p class="impact-source">Firebase Crashlytics, release 3.0.20, to Nov 29, 2026.</p>
+                </article>
+                <article class="impact-card impact-wide reveal" style="--d:100ms">
+                    <div class="impact-tag"><i class="fas fa-project-diagram" aria-hidden="true"></i>Platform and ecosystem</div>
+                    <h3>Built to scale across brands and apps</h3>
+                    <p>Native iOS work for the Roar Hunt platform and a shared sign-in architecture that connects a whole family of apps.</p>
+                    <dl class="impact-figures impact-figures-light">
+                        <div><dt>100+</dt><dd>Global sports brands powered by Roar Hunt</dd></div>
+                        <div><dt>5–10</dt><dd>Apps sharing one secure SSO</dd></div>
+                        <div><dt>16</dt><dd>Apps and products shipped</dd></div>
+                    </dl>
+                </article>
+            </div>
+        </div>
+    </section>
 
     <!-- About -->
-    <div class="container-xxl py-6" id="about">
+    <section class="container-xxl section" id="about">
         <div class="container">
+            <div class="section-head reveal">
+                <span class="section-eyebrow">About me</span>
+                <h2 class="section-title">Polished iOS products, from first idea to <span class="hl">App Store release</span></h2>
+            </div>
             <div class="row g-4">
-                <div class="col-lg-6 d-flex wow fadeInLeft" data-wow-delay="0.2s">
-                    <div class="about-box w-100">
-                        <div class="d-flex flex-column flex-sm-row align-items-sm-center mb-4">
-                            <div class="years flex-shrink-0 text-center mb-3 mb-sm-0 me-sm-4">
-                                <h1 class="display-1 mb-0">4.5+</h1>
-                                <h5 class="mb-0">Years</h5>
-                            </div>
-                            <h3 class="lh-base mb-0 text-center text-sm-start">of iOS development experience</h3>
-                        </div>
-                        <p class="mb-4 fs-6 fs-md-5">I contribute across the iOS lifecycle—from solution design and API integration to testing, release, and optimization. My focus is maintainable Swift code, dependable app performance, and quality experiences built with product, design, backend, and QA partners.</p>
-                        <div class="mb-4">
-                            <p class="mb-2 mb-sm-3 d-flex align-items-center"><i class="far fa-check-circle text-primary me-2 me-sm-3 flex-shrink-0"></i><span>Scalable architecture and maintainable codebases</span></p>
-                            <p class="mb-2 mb-sm-3 d-flex align-items-center"><i class="far fa-check-circle text-primary me-2 me-sm-3 flex-shrink-0"></i><span>Reliable performance and high-quality releases</span></p>
-                            <p class="mb-0 d-flex align-items-center"><i class="far fa-check-circle text-primary me-2 me-sm-3 flex-shrink-0"></i><span>Cross-functional collaboration and end-to-end ownership</span></p>
-                        </div>
-                        <a class="btn btn-outline-primary mt-2 align-self-start" href="case-studies.html">Explore case studies <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a>
+                <div class="col-lg-5 reveal" style="--d:50ms">
+                    <div class="about-highlight">
+                        <span class="about-orb about-orb-1" aria-hidden="true"></span>
+                        <span class="about-orb about-orb-2" aria-hidden="true"></span>
+                        <div class="about-years"><span data-count="4.5" data-decimals="1">4.5</span><sup>+</sup></div>
+                        <p class="about-years-label">years of iOS development</p>
+                        <p class="about-highlight-text">I contribute across the iOS lifecycle: solution design, API integration, testing, release and optimization. My focus is maintainable Swift code, dependable performance and quality experiences built with product, design, backend and QA partners.</p>
+                        <a class="btn btn-light about-cta" href="case-studies.html">Explore case studies <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a>
                     </div>
                 </div>
-                <div class="col-lg-6 d-flex wow fadeInRight" data-wow-delay="0.4s">
-                    <div class="about-box w-100">
-                        <div class="row g-3 mb-4">
-                            <div class="col-6"><img src="img/about-3.jpg" class="img-fluid rounded" alt=""></div>
-                            <div class="col-6"><img src="img/about-4.jpg" class="img-fluid rounded" alt=""></div>
+                <div class="col-lg-7">
+                    <div class="row g-4 h-100">
+                        <div class="col-sm-6 reveal" style="--d:100ms">
+                            <article class="about-feature">
+                                <span class="about-feature-icon"><i class="fas fa-route" aria-hidden="true"></i></span>
+                                <h3>End-to-End Ownership</h3>
+                                <p>Take features from technical planning through implementation, testing, release and post-release improvement.</p>
+                            </article>
                         </div>
-                        <div class="mb-4">
-                            <h4 class="text-primary mb-3">How I Contribute</h4>
-                            <h5 class="mb-2">End-to-End Ownership</h5>
-                            <p class="mb-0">Take iOS features from technical planning through implementation, testing, release, and post-release improvement.</p>
+                        <div class="col-sm-6 reveal" style="--d:200ms">
+                            <article class="about-feature">
+                                <span class="about-feature-icon"><i class="fas fa-people-arrows" aria-hidden="true"></i></span>
+                                <h3>Collaborative Delivery</h3>
+                                <p>Work with product, design, backend and QA to clarify requirements, weigh trade-offs and ship dependable experiences.</p>
+                            </article>
                         </div>
-                        <div>
-                            <h5 class="mb-2">Collaborative Product Delivery</h5>
-                            <p class="mb-0">Work with product, design, backend, and QA to clarify requirements, evaluate trade-offs, and deliver reliable user experiences.</p>
+                        <div class="col-sm-6 reveal" style="--d:300ms">
+                            <article class="about-feature">
+                                <span class="about-feature-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+                                <h3>Scalable Architecture</h3>
+                                <p>MVVM-C and Clean Architecture keep features modular, testable and easy to maintain as products grow.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6 reveal" style="--d:400ms">
+                            <article class="about-feature">
+                                <span class="about-feature-icon"><i class="fas fa-rocket" aria-hidden="true"></i></span>
+                                <h3>Reliable Releases</h3>
+                                <p>Automated builds, tests and App Store releases, backed by crash and analytics monitoring.</p>
+                            </article>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
     <!-- Skills & Experience -->
-    <div class="container-xxl py-6 pb-4" id="skill">
+    <div class="container-xxl section" id="skill">
         <div class="container">
-            <div class="row g-4">
-                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
-                    <h1 class="display-5 mb-4">Skills & Experience</h1>
-                    <p class="mb-4">Hands-on iOS experience across native development, architecture, API integration, quality, and product delivery.</p>
-                    <h3 class="mb-4">Core Competencies</h3>
+            <div class="section-head reveal">
+                <span class="section-eyebrow">Skills &amp; experience</span>
+                <h2 class="section-title">Hands-on iOS depth, <span class="hl">proven in production</span></h2>
+                <p class="text-muted mb-0">Native development, architecture, API integration, quality and product delivery.</p>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <h3 class="sk-subtitle reveal"><i class="fas fa-layer-group" aria-hidden="true"></i>Core competencies</h3>
                     <div class="row g-3">
-                        <div class="col-md-6">
-                            <div class="bg-light rounded p-3 h-100">
-                                <h5 class="mb-2">iOS Development</h5>
-                                <p class="mb-0">Swift · UIKit · SwiftUI · Xcode</p>
-                            </div>
+                        <div class="col-md-6 reveal" style="--d:0ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></span><h3>iOS Development</h3></header>
+                                <ul class="sk-chips"><li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>Auto Layout</li><li>Xcode</li></ul>
+                            </article>
                         </div>
-                        <div class="col-md-6">
-                            <div class="bg-light rounded p-3 h-100">
-                                <h5 class="mb-2">Architecture & State</h5>
-                                <p class="mb-0">MVVM · Clean Architecture · SOLID · State Management</p>
-                            </div>
+                        <div class="col-md-6 reveal" style="--d:60ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-sitemap" aria-hidden="true"></i></span><h3>Architecture</h3></header>
+                                <ul class="sk-chips"><li>MVVM</li><li>MVVM-C</li><li>Clean Architecture</li><li>SOLID</li><li>State management</li></ul>
+                            </article>
                         </div>
-                        <div class="col-md-6">
-                            <div class="bg-light rounded p-3 h-100">
-                                <h5 class="mb-2">APIs & Services</h5>
-                                <p class="mb-0">REST APIs · GraphQL · Firebase</p>
-                            </div>
+                        <div class="col-md-6 reveal" style="--d:120ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-plug" aria-hidden="true"></i></span><h3>APIs &amp; Services</h3></header>
+                                <ul class="sk-chips"><li>REST</li><li>GraphQL</li><li>WebSockets</li><li>MQTT</li><li>Firebase</li><li>Stripe</li></ul>
+                            </article>
                         </div>
-                        <div class="col-md-6">
-                            <div class="bg-light rounded p-3 h-100">
-                                <h5 class="mb-2">Quality & Delivery</h5>
-                                <p class="mb-0">Unit Testing · TDD · Git · Agile · App Store Releases</p>
-                            </div>
+                        <div class="col-md-6 reveal" style="--d:180ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span><h3>Security &amp; Auth</h3></header>
+                                <ul class="sk-chips"><li>SSO</li><li>OAuth 2.0</li><li>Keychain</li><li>Face ID / Touch ID</li><li>SSL pinning</li><li>AES-GCM encryption</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:240ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-database" aria-hidden="true"></i></span><h3>Data &amp; Devices</h3></header>
+                                <ul class="sk-chips"><li>Core Data</li><li>CoreBluetooth</li><li>Google Maps SDK</li><li>JSON</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:300ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-vial" aria-hidden="true"></i></span><h3>Quality &amp; Testing</h3></header>
+                                <ul class="sk-chips"><li>XCTest</li><li>XCUITest</li><li>TDD</li><li>RCA</li><li>Instruments</li><li>SwiftLint</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:360ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></span><h3>Delivery &amp; Tools</h3></header>
+                                <ul class="sk-chips"><li>Git</li><li>Bitbucket</li><li>Azure DevOps</li><li>CI/CD</li><li>Jira</li><li>Asana</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:420ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-chart-pie" aria-hidden="true"></i></span><h3>Monitoring &amp; Analytics</h3></header>
+                                <ul class="sk-chips"><li>Crashlytics</li><li>Firebase Analytics</li><li>Mixpanel</li><li>Microsoft Clarity</li></ul>
+                            </article>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.3s">
-                    <ul class="nav nav-pills rounded border border-2 border-primary mb-4" role="tablist">
-                        <li class="nav-item w-50" role="presentation"><button type="button" class="nav-link w-100 py-3 fs-5 active" id="experience-tab" data-bs-toggle="pill" data-bs-target="#tab-1" role="tab" aria-controls="tab-1" aria-selected="true">Experience</button></li>
-                        <li class="nav-item w-50" role="presentation"><button type="button" class="nav-link w-100 py-3 fs-5" id="education-tab" data-bs-toggle="pill" data-bs-target="#tab-2" role="tab" aria-controls="tab-2" aria-selected="false">Education</button></li>
+                <div class="col-lg-6 reveal" style="--d:100ms">
+                    <ul class="nav nav-pills sk-tabs" role="tablist">
+                        <li class="nav-item" role="presentation"><button type="button" class="nav-link active" id="experience-tab" data-bs-toggle="pill" data-bs-target="#tab-1" role="tab" aria-controls="tab-1" aria-selected="true"><i class="fas fa-briefcase me-2" aria-hidden="true"></i>Experience</button></li>
+                        <li class="nav-item" role="presentation"><button type="button" class="nav-link" id="education-tab" data-bs-toggle="pill" data-bs-target="#tab-2" role="tab" aria-controls="tab-2" aria-selected="false"><i class="fas fa-graduation-cap me-2" aria-hidden="true"></i>Education</button></li>
                     </ul>
                     <div class="tab-content">
-                        <div id="tab-1" class="tab-pane fade show p-0 active" role="tabpanel" aria-labelledby="experience-tab">
-                            <div class="row g-3">
-                                <div class="col-sm-6">
-                                    <div class="bg-light border-start border-3 border-primary rounded p-3 h-100">
-                                        <p class="text-primary fw-semibold mb-2">Jun 2024 – Present</p>
-                                        <h5 class="mb-1">Senior iOS Developer</h5>
-                                        <h6 class="text-muted mb-0"><a class="text-muted" href="https://yellowpanther.io/" target="_blank" rel="noopener noreferrer">Yellow Panther Pvt. Ltd.</a></h6>
+                        <div id="tab-1" class="tab-pane fade show active" role="tabpanel" aria-labelledby="experience-tab">
+                            <div class="tl">
+                                <article class="tl-item">
+                                    <div class="tl-card">
+                                        <div class="tl-head">
+                                            <span class="tl-badge">YP</span>
+                                            <div class="tl-title">
+                                                <h4>Senior iOS Developer</h4>
+                                                <a href="https://yellowpanther.io/" target="_blank" rel="noopener noreferrer">Yellow Panther Pvt. Ltd.</a>
+                                            </div>
+                                            <span class="tl-date tl-current"><span class="tl-live" aria-hidden="true"></span>Jun 2024 – Present</span>
+                                        </div>
+                                        <ul class="tl-list">
+                                            <li>Architected native iOS solutions for <strong>Roar Hunt</strong>, a platform powering <strong>100+ global sports brands</strong>, and shipped <strong>5+ high-visibility apps</strong> for Team GB (Olympics), BNP Paribas, LNB and Premier Padel.</li>
+                                            <li>Built a centralized <strong>cross-app SSO</strong> across <strong>5–10 apps</strong> using OAuth 2.0, Shared Keychain Groups and Face ID / Touch ID, alongside Stripe payments, GraphQL/REST and Firebase.</li>
+                                            <li>Kept a <strong>99.8%+ crash-free session rate</strong> on high-traffic releases using Crashlytics, Mixpanel and Microsoft Clarity. LNB measures <strong>99.95%</strong> over 105K sessions.</li>
+                                            <li>Led client requirement gathering, sprint deliveries, peer code reviews and end-to-end App Store deployments.</li>
+                                        </ul>
+                                        <ul class="sk-chips tl-stack" aria-label="Tech stack"><li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>MVVM-C</li><li>GraphQL</li><li>Firebase</li><li>Stripe</li><li>OAuth 2.0</li></ul>
                                     </div>
-                                </div>
-                                <div class="col-sm-6">
-                                    <div class="bg-light border-start border-3 border-primary rounded p-3 h-100">
-                                        <p class="text-primary fw-semibold mb-2">Mar 2022 – Jun 2024</p>
-                                        <h5 class="mb-1">iOS Developer</h5>
-                                        <h6 class="text-muted mb-0"><a class="text-muted" href="https://www.brainvire.com/" target="_blank" rel="noopener noreferrer">Brainvire Infotech Inc.</a></h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div id="tab-2" class="tab-pane fade p-0" role="tabpanel" aria-labelledby="education-tab">
-                            <div class="row">
-                                <div class="col-12">
-                                    <div class="bg-light border-start border-3 border-primary rounded p-4">
-                                        <p class="text-primary fw-semibold mb-2">2018 – 2022 <span class="text-muted fw-normal">| Grade A</span></p>
-                                        <h5 class="mb-1">Bachelor of Engineering in Information Technology</h5>
-                                        <h6 class="text-muted mb-0">Gujarat Technological University</h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="mt-4">
-                            <div class="d-flex flex-column gap-3">
-                                <article class="bg-light rounded p-3">
-                                    <h5 class="mb-2">Security &amp; Authentication</h5>
-                                    <p class="mb-0">Secure Storage · TLS Pinning · SSO</p>
                                 </article>
-                                <article class="bg-light rounded p-3">
-                                    <h5 class="mb-2">CI/CD &amp; Release Engineering</h5>
-                                    <p class="mb-0">Automated Builds · Test Pipelines · App Store Releases</p>
+                                <article class="tl-item">
+                                    <div class="tl-card">
+                                        <div class="tl-head">
+                                            <span class="tl-badge tl-badge-alt">BV</span>
+                                            <div class="tl-title">
+                                                <h4>iOS Developer</h4>
+                                                <a href="https://www.brainvire.com/" target="_blank" rel="noopener noreferrer">Brainvire Infotech Inc.</a>
+                                            </div>
+                                            <span class="tl-date">Mar 2022 – Jun 2024</span>
+                                        </div>
+                                        <ul class="tl-list">
+                                            <li>Built native iOS apps for enterprise clients including <strong>Nike</strong> and fintech platforms <strong>IIFL</strong> and <strong>5paisa</strong>, plus IoT, real-time chat and booking apps.</li>
+                                            <li>Developed low-latency fintech modules: <strong>real-time stock tickers</strong>, secure fund transactions, KYC verification and biometric login with data encryption.</li>
+                                            <li>Delivered modular features over REST, <strong>WebSockets</strong>, CoreBluetooth and Core Data, with strong unit-test coverage and smooth <strong>60fps</strong> UI.</li>
+                                        </ul>
+                                        <ul class="sk-chips tl-stack" aria-label="Tech stack"><li>Swift</li><li>UIKit</li><li>SwiftUI</li><li>WebSockets</li><li>CoreBluetooth</li><li>Core Data</li><li>XCTest</li></ul>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        <div id="tab-2" class="tab-pane fade" role="tabpanel" aria-labelledby="education-tab">
+                            <div class="tl">
+                                <article class="tl-item">
+                                    <div class="tl-card">
+                                        <div class="tl-head">
+                                            <span class="tl-badge tl-badge-edu"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                                            <div class="tl-title">
+                                                <h4>Bachelor of Engineering in Information Technology</h4>
+                                                <span class="tl-org">Gujarat Technological University</span>
+                                            </div>
+                                            <span class="tl-date">2018 – 2022</span>
+                                        </div>
+                                        <p class="tl-note"><i class="fas fa-award" aria-hidden="true"></i> Graduated with Grade A</p>
+                                    </div>
                                 </article>
                             </div>
                         </div>
@@ -216,73 +363,96 @@
     </div>
 
     <!-- Service / Expertise -->
-    <div class="container-fluid bg-light my-4 py-4" id="service">
+    <div class="container-fluid section section-dark" id="service">
         <div class="container">
-            <div class="row mb-4 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="col-lg-8">
-                    <h1 class="display-5 mb-2">Technical Expertise</h1>
-                    <p class="text-muted mb-0">iPhone app engineering, data and AI integrations, secure development, and product-focused delivery.</p>
-                </div>
+            <div class="section-head reveal">
+                <span class="section-eyebrow">Expertise</span>
+                <h2 class="section-title">Technical <span class="hl">Expertise</span></h2>
+                <p class="text-muted mb-0">iPhone app engineering, data and AI integrations, secure development, and product-focused delivery.</p>
             </div>
-            <div class="expertise-carousel owl-carousel" aria-label="Technical expertise">
-                <div>
-                    <article class="service-item d-flex flex-column bg-white rounded h-100 p-4">
-                        <div class="bg-icon flex-shrink-0 mb-3"><i class="fa fa-mobile-alt fa-2x text-dark"></i></div>
-                        <h4 class="mb-2">iPhone App Development</h4>
-                        <h6 class="mb-3 text-primary">Swift · UIKit · SwiftUI</h6>
-                        <p class="mb-0">Build intuitive native mobile apps with polished interactions and a focus on Apple platform standards.</p>
-                    </article>
-                </div>
-                <div>
-                    <article class="service-item d-flex flex-column bg-white rounded h-100 p-4">
-                        <div class="bg-icon flex-shrink-0 mb-3"><i class="fa fa-sitemap fa-2x text-dark"></i></div>
-                        <h4 class="mb-2">Architecture & State Management</h4>
-                        <h6 class="mb-3 text-primary">MVVM · Design Patterns · State</h6>
-                        <p class="mb-0">Apply proven patterns and predictable state management to keep features modular, testable, and maintainable.</p>
-                    </article>
-                </div>
-                <div>
-                    <article class="service-item d-flex flex-column bg-white rounded h-100 p-4">
-                        <div class="bg-icon flex-shrink-0 mb-3"><i class="fa fa-chart-line fa-2x text-dark"></i></div>
-                        <h4 class="mb-2">Data, AI & ML Integration</h4>
-                        <h6 class="mb-3 text-primary">Data Analysis · Data Science · AI/ML</h6>
-                        <p class="mb-0">Connect mobile apps with data and AI/ML capabilities, turning analytical results into useful product experiences.</p>
-                    </article>
-                </div>
-                <div>
-                    <article class="service-item d-flex flex-column bg-white rounded h-100 p-4">
-                        <div class="bg-icon flex-shrink-0 mb-3"><i class="fa fa-shield-alt fa-2x text-dark"></i></div>
-                        <h4 class="mb-2">Quality, Security & Compliance</h4>
-                        <h6 class="mb-3 text-primary">TDD · Version Control · Information Security</h6>
-                        <p class="mb-0">Use test-driven development, secure coding, and compliance-aware practices throughout the software development life cycle.</p>
-                    </article>
-                </div>
-                <div>
-                    <article class="service-item d-flex flex-column bg-white rounded h-100 p-4">
-                        <div class="bg-icon flex-shrink-0 mb-3"><i class="fa fa-users fa-2x text-dark"></i></div>
-                        <h4 class="mb-2">Product Strategy & Problem-Solving</h4>
-                        <h6 class="mb-3 text-primary">Product Management · Business Goals · Agile</h6>
-                        <p class="mb-0">Partner across teams to solve problems and deliver app improvements aligned with business strategy and performance.</p>
-                    </article>
-                </div>
-                <div>
-                    <article class="service-item d-flex flex-column bg-white rounded h-100 p-4">
-                        <div class="bg-icon flex-shrink-0 mb-3"><i class="fa fa-tachometer-alt fa-2x text-dark"></i></div>
-                        <h4 class="mb-2">Performance & Reliability</h4>
-                        <h6 class="mb-3 text-primary">Profiling · Debugging · Quality</h6>
-                        <p class="mb-0">Diagnose issues, improve responsiveness, and support dependable releases through every stage of delivery.</p>
-                    </article>
-                </div>
+            <div class="ex-grid">
+                <article class="ex-card ex-wide reveal" style="--d:0ms">
+                    <span class="ex-num" aria-hidden="true">01</span>
+                    <div class="ex-split">
+                        <div>
+                            <span class="ex-icon"><i class="fa fa-mobile-alt" aria-hidden="true"></i></span>
+                            <h3>iPhone App Development</h3>
+                            <p>Build intuitive native mobile apps with polished interactions and a focus on Apple platform standards.</p>
+                            <ul class="ex-tags"><li>Swift</li><li>SwiftUI</li><li>UIKit</li></ul>
+                        </div>
+                        <div class="ex-code" aria-hidden="true">
+                            <div class="ex-code-bar"><i></i><i></i><i></i><span>ProfileCard.swift</span></div>
+                            <pre><code><span class="k">struct</span> <span class="t">ProfileCard</span>: <span class="t">View</span> {
+  <span class="k">let</span> name: <span class="t">String</span>
+
+  <span class="k">var</span> body: <span class="k">some</span> <span class="t">View</span> {
+    <span class="t">VStack</span>(spacing: <span class="n">12</span>) {
+      <span class="t">Avatar</span>()
+      <span class="t">Text</span>(name)
+        .<span class="f">font</span>(.title2.bold())
+    }
+    .<span class="f">padding</span>()
+    .<span class="f">background</span>(.thinMaterial)
+  }
+}</code></pre>
+                        </div>
+                    </div>
+                </article>
+                <article class="ex-card reveal" style="--d:80ms">
+                    <span class="ex-num" aria-hidden="true">02</span>
+                    <span class="ex-icon"><i class="fa fa-sitemap" aria-hidden="true"></i></span>
+                    <h3>Architecture &amp; State Management</h3>
+                    <p>Apply proven patterns and predictable state management to keep features modular, testable, and maintainable.</p>
+                    <ul class="ex-tags"><li>MVVM-C</li><li>Design patterns</li><li>State</li></ul>
+                </article>
+                <article class="ex-card reveal" style="--d:0ms">
+                    <span class="ex-num" aria-hidden="true">03</span>
+                    <span class="ex-icon"><i class="fa fa-chart-line" aria-hidden="true"></i></span>
+                    <h3>Data, AI &amp; ML Integration</h3>
+                    <p>Connect mobile apps with data and AI/ML capabilities, turning analytical results into useful product experiences.</p>
+                    <ul class="ex-tags"><li>Data analysis</li><li>Data science</li><li>AI / ML</li></ul>
+                </article>
+                <article class="ex-card reveal" style="--d:80ms">
+                    <span class="ex-num" aria-hidden="true">04</span>
+                    <span class="ex-icon"><i class="fa fa-shield-alt" aria-hidden="true"></i></span>
+                    <h3>Quality, Security &amp; Compliance</h3>
+                    <p>Use test-driven development, secure coding, and compliance-aware practices throughout the software development life cycle.</p>
+                    <ul class="ex-tags"><li>TDD</li><li>Version control</li><li>Info security</li></ul>
+                </article>
+                <article class="ex-card reveal" style="--d:160ms">
+                    <span class="ex-num" aria-hidden="true">05</span>
+                    <span class="ex-icon"><i class="fa fa-users" aria-hidden="true"></i></span>
+                    <h3>Product Strategy &amp; Problem-Solving</h3>
+                    <p>Partner across teams to solve problems and deliver app improvements aligned with business strategy and performance.</p>
+                    <ul class="ex-tags"><li>Product management</li><li>Business goals</li><li>Agile</li></ul>
+                </article>
+                <article class="ex-card ex-full reveal" style="--d:0ms">
+                    <span class="ex-num" aria-hidden="true">06</span>
+                    <div class="ex-proof">
+                        <div class="ex-proof-text">
+                            <span class="ex-icon"><i class="fa fa-tachometer-alt" aria-hidden="true"></i></span>
+                            <h3>Performance &amp; Reliability</h3>
+                            <p>Diagnose issues, improve responsiveness, and support dependable releases through every stage of delivery.</p>
+                            <ul class="ex-tags"><li>Profiling</li><li>Debugging</li><li>Quality</li></ul>
+                        </div>
+                        <dl class="ex-stats">
+                            <div><dt>99.8%+</dt><dd>Crash-free sessions on high-traffic releases</dd></div>
+                            <div><dt>60fps</dt><dd>Smooth UI under live market feeds</dd></div>
+                            <div><dt>100+</dt><dd>Sports brands powered by Roar Hunt</dd></div>
+                        </dl>
+                    </div>
+                </article>
             </div>
         </div>
     </div>
 
     <!-- Projects -->
-    <div class="container-xxl py-4 pt-3" id="project">
+    <div class="container-xxl section" id="project">
         <div class="container">
-            <div class="row g-4 mb-4 align-items-end wow fadeInUp" data-wow-delay="0.1s">
+            <div class="row g-4 mb-4 align-items-end reveal">
                 <div class="col-lg-8">
-                    <h1 class="display-5 mb-2">Featured Projects</h1>
+                    <span class="section-eyebrow">Selected work</span>
+                    <h2 class="section-title mb-2">Featured <span class="hl">Projects</span></h2>
                     <p class="text-muted mb-0">Explore iOS apps and sports-tech products across sports, travel and booking, finance, commerce, and more.</p>
                 </div>
                 <div class="col-lg-4 d-flex justify-content-lg-end">
@@ -293,16 +463,16 @@
             </div>
             <div class="portfolio-carousel owl-carousel" role="region" aria-roledescription="carousel" aria-label="Featured iOS projects">
                 <!-- LNB -->
-                <div class="portfolio-item" data-category="sports">
+                <div class="portfolio-item" data-category="sports" data-metric="54K+ downloads">
                     <div class="portfolio-img">
-                        <img src="img/lnb.png" class="img-fluid portfolio-image" alt="LNB Basketball" loading="lazy" decoding="async">
+                        <img src="img/lnb.webp" class="img-fluid portfolio-image" alt="LNB Basketball" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>LNB (Ligue Nationale de Basket)</h4>
                                 <p>Live scores, team standings, player statistics, fixtures, and news for French professional basketball.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/lnb.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/lnb.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/lnb/id1566382132"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -311,14 +481,14 @@
                 <!-- ROAR -->
                 <div class="portfolio-item" data-category="sports-tech">
                     <div class="portfolio-img">
-                        <img src="img/roar.svg" class="img-fluid portfolio-image" alt="ROAR AI audience segmentation product" loading="lazy" decoding="async">
+                        <img src="img/roar.webp" class="img-fluid portfolio-image" alt="ROAR AI fan segmentation product" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>ROAR – AI Fan Segmentation</h4>
                                 <p>Turn natural-language descriptions into audience segments for sports organizations.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/roar.svg" data-lightbox="portfolio" aria-label="Preview ROAR product artwork"><i class="fa fa-eye" aria-hidden="true"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/roar.webp" data-lightbox="portfolio" aria-label="Preview ROAR product artwork"><i class="fa fa-eye" aria-hidden="true"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://www.linkedin.com/posts/praharshparikh_roar-fanengagement-sportstech-activity-7525873687795900416-CSXZ/" target="_blank" rel="noopener noreferrer" data-action-label="View product post" aria-label="View ROAR product post on LinkedIn"><i class="fa fa-link" aria-hidden="true"></i></a>
                             </div>
                         </div>
@@ -327,30 +497,30 @@
                 <!-- HUNT -->
                 <div class="portfolio-item" data-category="sports-tech">
                     <div class="portfolio-img">
-                        <img src="img/hunt.svg" class="img-fluid portfolio-image" alt="HUNT sports content page builder product" loading="lazy" decoding="async">
+                        <img src="img/hunt.webp" class="img-fluid portfolio-image" alt="HUNT sports content page builder product" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>HUNT – Sports Content Platform</h4>
                                 <p>Build and schedule sports pages with modular blocks, live preview, and geo-targeted sponsor content.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/hunt.svg" data-lightbox="portfolio" aria-label="Preview HUNT product artwork"><i class="fa fa-eye" aria-hidden="true"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/hunt.webp" data-lightbox="portfolio" aria-label="Preview HUNT product artwork"><i class="fa fa-eye" aria-hidden="true"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://www.linkedin.com/posts/praharshparikh_activity-7526273817350963202-6OW8" target="_blank" rel="noopener noreferrer" data-action-label="View product post" aria-label="View HUNT product post on LinkedIn"><i class="fa fa-link" aria-hidden="true"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
                 <!-- iMote -->
-                <div class="portfolio-item" data-category="entertainment">
+                <div class="portfolio-item" data-category="entertainment" data-metric="Top Grossing · Utilities">
                     <div class="portfolio-img">
-                        <img src="img/imote.png" class="img-fluid portfolio-image" alt="iMote Remote" loading="lazy" decoding="async">
+                        <img src="img/imote.webp" class="img-fluid portfolio-image" alt="iMote Remote" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>iMote – Universal TV Remote</h4>
                                 <p>Control compatible smart TVs, with streaming, casting, and screen-mirroring features.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/imote.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/imote.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/gb/app/universal-remote-tv-control/id6477382010"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -359,14 +529,14 @@
                 <!-- Recce -->
                 <div class="portfolio-item" data-category="entertainment">
                     <div class="portfolio-img">
-                        <img src="img/recce.png" class="img-fluid portfolio-image" alt="Recce Reviews" loading="lazy" decoding="async">
+                        <img src="img/recce.webp" class="img-fluid portfolio-image" alt="Recce Reviews" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Recce – Movie & TV Reviews</h4>
                                 <p>Discover films and series, share reviews with friends, and explore community ratings.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/recce.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/recce.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/recce-movie-tv-reviews/id6744403307"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -375,14 +545,14 @@
                 <!-- iSU -->
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
-                        <img src="img/isu.png" class="img-fluid portfolio-image" alt="International Skating Union app" loading="lazy" decoding="async">
+                        <img src="img/isu.webp" class="img-fluid portfolio-image" alt="International Skating Union app" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>ISU – Home of Skating</h4>
                                 <p>Official mobile app from the International Skating Union for the global skating community.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/isu.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/isu.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/isu-home-of-skating-official/id1609077987"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -391,15 +561,15 @@
                 <!-- Assila Air -->
                 <div class="portfolio-item" data-category="travel">
                     <div class="portfolio-img">
-                        <img src="img/assila.png" class="img-fluid portfolio-image" alt="Assila Air" loading="lazy" decoding="async">
+                        <img src="img/assila.webp" class="img-fluid portfolio-image" alt="Assila Air" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Assila Air – Private Jet Booking</h4>
                                 <p>Search and book private flights, then manage bookings and travel details.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/assila.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/gb/app/assila-air/id6670315453"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/assila.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <span class="portfolio-note"><i class="fas fa-archive" aria-hidden="true"></i> No longer on the App Store</span>
                             </div>
                         </div>
                     </div>
@@ -407,14 +577,14 @@
                 <!-- Premier Padel -->
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
-                        <img src="img/padel.png" class="img-fluid portfolio-image" alt="Premier Padel" loading="lazy" decoding="async">
+                        <img src="img/padel.webp" class="img-fluid portfolio-image" alt="Premier Padel" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Premier Padel – Fan App</h4>
                                 <p>Follow live scores, rankings, schedules, and tournament updates from Premier Padel.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/padel.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/padel.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/premier-padel/id6504236153"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -423,14 +593,14 @@
                 <!-- PDF Scanner -->
                 <div class="portfolio-item" data-category="productivity">
                     <div class="portfolio-img">
-                        <img src="img/pdfscan.png" class="img-fluid portfolio-image" alt="PDF Scanner" loading="lazy" decoding="async">
+                        <img src="img/pdfscan.webp" class="img-fluid portfolio-image" alt="PDF Scanner" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>PDF Scanner – Smart Toolkit</h4>
                                 <p>Scan documents, run OCR, and merge, split, compress, or secure PDF files.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/pdfscan.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/pdfscan.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/pdf-scanner-scan-documents/id6450445023"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -439,14 +609,14 @@
                 <!-- Cost Keeper -->
                 <div class="portfolio-item" data-category="finance">
                     <div class="portfolio-img">
-                        <img src="img/costkeeper.png" class="img-fluid portfolio-image" alt="Cost Keeper" loading="lazy" decoding="async">
+                        <img src="img/costkeeper.webp" class="img-fluid portfolio-image" alt="Cost Keeper" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Cost Keeper – Finance Tracker</h4>
                                 <p>Track budgets, income, expenses, assets, and personal-finance insights.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/costkeeper.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/costkeeper.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/expense-tracker-moneymap/id6458976090"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -455,15 +625,15 @@
                 <!-- Alokozay -->
                 <div class="portfolio-item" data-category="commerce">
                     <div class="portfolio-img">
-                        <img src="img/alokozay.png" class="img-fluid portfolio-image" alt="Alokozay" loading="lazy" decoding="async">
+                        <img src="img/alokozay.webp" class="img-fluid portfolio-image" alt="Alokozay" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Alokozay – Online Grocery</h4>
                                 <p>Shop groceries online, browse offers, and arrange home delivery.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/alokozay.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/us/app/alokozayshop-online-grocery/id155133948"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/alokozay.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/us/app/alokozayshop-online-grocery/id1551339483"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -471,14 +641,14 @@
                 <!-- 4Improve -->
                 <div class="portfolio-item" data-category="health">
                     <div class="portfolio-img">
-                        <img src="img/4improve.png" class="img-fluid portfolio-image" alt="4Improve" loading="lazy" decoding="async">
+                        <img src="img/4improve.webp" class="img-fluid portfolio-image" alt="4Improve" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>4Improve – Health & Wellness</h4>
                                 <p>Support healthy routines with fitness, yoga, nutrition, and habit-tracking features.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/4improve.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/4improve.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/4improve/id1598158109"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -487,15 +657,15 @@
                 <!-- Gatherhall -->
                 <div class="portfolio-item" data-category="communication">
                     <div class="portfolio-img">
-                        <img src="img/gather.png" class="img-fluid portfolio-image" alt="Gatherhall" loading="lazy" decoding="async">
+                        <img src="img/gather.webp" class="img-fluid portfolio-image" alt="Gatherhall" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Gatherhall – Messenger</h4>
                                 <p>Combine messaging and voice/video calls with Waves, news, and online conference meetings.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/gather.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/pe/app/gatherhall/id1573774554"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/gather.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <span class="portfolio-note"><i class="fas fa-archive" aria-hidden="true"></i> No longer on the App Store</span>
                             </div>
                         </div>
                     </div>
@@ -503,14 +673,14 @@
                 <!-- BNP -->
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
-                        <img src="img/bnp.png" class="img-fluid portfolio-image" alt="BNP Paribas Open" loading="lazy" decoding="async">
+                        <img src="img/bnp.webp" class="img-fluid portfolio-image" alt="BNP Paribas Open" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>BNP Paribas Open – Player Management</h4>
                                 <p>Coordinate tournament logistics, including rides, meals, racquet stringing, profiles, and schedules.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/bnp.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/bnp.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/bnp-paribas-open-official/id6477405597"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -519,14 +689,14 @@
                 <!-- IPO Trends -->
                 <div class="portfolio-item" data-category="finance">
                     <div class="portfolio-img">
-                        <img src="img/ipo.png" class="img-fluid portfolio-image" alt="IPO Trends" loading="lazy" decoding="async">
+                        <img src="img/ipo.webp" class="img-fluid portfolio-image" alt="IPO Trends" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>IPO Trends – Smart IPO Tracker</h4>
                                 <p>Track IPO details, allotment updates, grey-market premiums, AI insights, and market news.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/ipo.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/ipo.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                                 <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/us/app/ipo-trend-ipo-allotment-gmp/id6738792695"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
@@ -535,15 +705,15 @@
                 <!-- Team GB -->
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
-                        <img src="img/teamgb.png" class="img-fluid portfolio-image" alt="Team GB" loading="lazy" decoding="async">
+                        <img src="img/teamgb.webp" class="img-fluid portfolio-image" alt="Team GB" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Team GB – Olympic Fan Experience</h4>
                                 <p>Follow Team GB with live coverage, athlete profiles, medal tables, and event schedules.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/teamgb.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/team-gb-official-app/id6544809056"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/teamgb.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <span class="portfolio-note"><i class="fas fa-archive" aria-hidden="true"></i> No longer on the App Store</span>
                             </div>
                         </div>
                     </div>
@@ -572,98 +742,103 @@
     </div>
 
     <!-- Testimonials -->
-    <!-- <div class="container-fluid bg-light py-5 my-5" id="testimonial">
-        <div class="container-fluid py-5">
-            <h1 class="display-5 text-center mb-2 wow fadeInUp" data-wow-delay="0.1s">Testimonials</h1>
-            <p class="text-center text-muted mb-5 wow fadeInUp" data-wow-delay="0.2s">Feedback from colleagues and technical leaders</p>
-            <div class="row justify-content-center">
-                <div class="col-lg-3 d-none d-lg-block">
-                    <div class="testimonial-left h-100">
-                      //  <img class="img-fluid wow fadeIn" data-wow-delay="0.1s" src="img/sagar.jpg" alt="Sagar Nandha">
-                      //  <img class="img-fluid wow fadeIn" data-wow-delay="0.3s" src="img/keval.jpg" alt="Keval Patel">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.5s" src="img/testimonial-2.jpg" alt="Subhash">
-                    </div>
+    <div class="container-fluid bg-light section" id="testimonial">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-eyebrow">Testimonials</span>
+                <h2 class="section-title">What <span class="hl">colleagues</span> say</h2>
+                <p class="text-muted mb-0">Feedback from colleagues and technical leaders I've worked with.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 reveal" style="--d:50ms">
+                    <figure class="testimonial-card">
+                        <i class="fas fa-quote-right testimonial-mark" aria-hidden="true"></i>
+                        <blockquote>Arjav demonstrates exceptional ownership and technical expertise. His ability to architect scalable solutions and mentor teammates makes him a valuable asset.</blockquote>
+                        <figcaption>
+                            <img src="img/sagar.jpg" alt="Sagar Nandha" width="56" height="56" loading="lazy" decoding="async">
+                            <span><strong>Sagar Nandha</strong><small>iOS Tech Lead</small></span>
+                            <span class="testimonial-company">Yellow Panther</span>
+                        </figcaption>
+                    </figure>
                 </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="owl-carousel testimonial-carousel">
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-4">
-                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/sagar.jpg" alt="Sagar">
-                                <div class="testimonial-icon"><i class="fa fa-quote-left text-primary"></i></div>
-                            </div>
-                            <p class="fs-5 fst-italic">"Arjav demonstrates exceptional ownership and technical expertise. His ability to architect scalable solutions and mentor teammates makes him a valuable asset."</p>
-                            <hr class="w-25 mx-auto"><h5>Sagar Nandha</h5><span>iOS Tech Lead • Yellow Panther</span>
-                        </div>
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-4">
-                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/keval.jpg" alt="Keval">
-                                <div class="testimonial-icon"><i class="fa fa-quote-left text-primary"></i></div>
-                            </div>
-                            <p class="fs-5 fst-italic">"Arjav writes clean, maintainable code and approaches complex challenges with confidence. He actively supports the team through reviews and guidance."</p>
-                            <hr class="w-25 mx-auto"><h5>Keval Patel</h5><span>Tech Lead • Yellow Panther</span>
-                        </div>
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-4">
-                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/testimonial-2.jpg" alt="Subhash">
-                                <div class="testimonial-icon"><i class="fa fa-quote-left text-primary"></i></div>
-                            </div>
-                            <p class="fs-5 fst-italic">"Arjav has a strong grasp of mobile architecture and delivers reliable, high-performance solutions. His professionalism greatly contributed to our success."</p>
-                            <hr class="w-25 mx-auto"><h5>Subhash Khimani</h5><span>Team Lead • Brainvire</span>
-                        </div>
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-4">
-                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/testimonial-3.jpg" alt="Mohak">
-                                <div class="testimonial-icon"><i class="fa fa-quote-left text-primary"></i></div>
-                            </div>
-                            <p class="fs-5 fst-italic">"Arjav is dependable and results-driven. His attention to detail and dedication to robust applications make him a reliable engineer."</p>
-                            <hr class="w-25 mx-auto"><h5>Mohak Parmar</h5><span>Team Lead • Brainvire</span>
-                        </div>
-                    </div>
+                <div class="col-md-6 reveal" style="--d:150ms">
+                    <figure class="testimonial-card">
+                        <i class="fas fa-quote-right testimonial-mark" aria-hidden="true"></i>
+                        <blockquote>Arjav writes clean, maintainable code and approaches complex challenges with confidence. He actively supports the team through reviews and guidance.</blockquote>
+                        <figcaption>
+                            <img src="img/keval.jpg" alt="Keval Patel" width="56" height="56" loading="lazy" decoding="async">
+                            <span><strong>Keval Patel</strong><small>Tech Lead</small></span>
+                            <span class="testimonial-company">Yellow Panther</span>
+                        </figcaption>
+                    </figure>
                 </div>
-                <div class="col-lg-3 d-none d-lg-block">
-                    <div class="testimonial-right h-100">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.1s" src="img/keval.jpg" alt="Keval">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.3s" src="img/testimonial-3.jpg" alt="Mohak">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.5s" src="img/testimonial-2.jpg" alt="Subhash">
-                    </div>
+                <div class="col-md-6 reveal" style="--d:250ms">
+                    <figure class="testimonial-card">
+                        <i class="fas fa-quote-right testimonial-mark" aria-hidden="true"></i>
+                        <blockquote>Arjav has a strong grasp of mobile architecture and delivers reliable, high-performance solutions. His professionalism greatly contributed to our success.</blockquote>
+                        <figcaption>
+                            <img src="img/testimonial-2.jpg" alt="Subhash Khimani" width="56" height="56" loading="lazy" decoding="async">
+                            <span><strong>Subhash Khimani</strong><small>Team Lead</small></span>
+                            <span class="testimonial-company">Brainvire</span>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-6 reveal" style="--d:350ms">
+                    <figure class="testimonial-card">
+                        <i class="fas fa-quote-right testimonial-mark" aria-hidden="true"></i>
+                        <blockquote>Arjav is dependable and results-driven. His attention to detail and dedication to robust applications make him a reliable engineer.</blockquote>
+                        <figcaption>
+                            <img src="img/testimonial-3.jpg" alt="Mohak Parmar" width="56" height="56" loading="lazy" decoding="async">
+                            <span><strong>Mohak Parmar</strong><small>Team Lead</small></span>
+                            <span class="testimonial-company">Brainvire</span>
+                        </figcaption>
+                    </figure>
                 </div>
             </div>
         </div>
-    </div> -->
+    </div>
 
     <!-- Contact -->
-    <div class="container-xxl pb-3" id="contact">
-        <div class="container py-4">
-            <div class="row mb-3 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="col-12">
-                    <h1 class="display-5 mb-2">Let's Work Together</h1>
-                    <p class="text-muted mb-0">Open to remote, hybrid, or on-site Senior iOS Developer roles in Pune, Bengaluru, Gurugram, Hyderabad, Delhi, and Ahmedabad. Ready to relocate.</p>
-                </div>
+    <div class="container-xxl section" id="contact">
+        <div class="container">
+            <div class="section-head section-head-wide reveal">
+                <span class="section-eyebrow">Contact</span>
+                <h2 class="section-title">Let's build something <span class="hl">great</span> together</h2>
+                <p class="text-muted mb-0">Open to remote, hybrid, or on-site Senior iOS Developer roles in Pune, Bengaluru, Gurugram, Hyderabad, Delhi, and Ahmedabad. Ready to relocate.</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-5 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <p class="mb-2">Location</p><h3 class="fw-bold"><a class="contact-link" href="https://maps.google.com/?q=Ahmedabad%2C%20Gujarat%2C%20India" target="_blank" rel="noopener noreferrer" aria-label="Open Ahmedabad, Gujarat, India in Google Maps">Ahmedabad, Gujarat, India</a></h3><hr>
-                    <p class="mb-2">Call</p><h3 class="fw-bold"><a class="contact-link" href="tel:+919586415173">+91 9586415173</a></h3><hr>
-                    <p class="mb-2">Mail</p><h3 class="fw-bold"><a class="contact-link" href="mailto:arjav.devios@gmail.com">arjav.devios@gmail.com</a></h3><hr>
-                    <p class="mb-2">Follow</p>
-                    <div class="d-flex pt-2">
-                        <a class="btn btn-square btn-primary me-2" href="https://www.linkedin.com/in/arjav-prajapati-3535a2181/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="btn btn-square btn-primary me-2" href="https://github.com/arjav208/" target="_blank"><i class="fab fa-github"></i></a>
-                        <a class="btn btn-square btn-primary me-2" href="https://www.instagram.com/pr_arjav2022/" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a class="btn btn-square btn-primary" href="https://x.com/arjav_prajapati" target="_blank"><i class="fab fa-twitter"></i></a>
+                <div class="col-lg-5 reveal contact-left" style="--d:50ms">
+                    <ul class="contact-list">
+                        <li><span class="contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span><div><small>Location</small><a class="contact-link" href="https://maps.google.com/?q=Ahmedabad%2C%20Gujarat%2C%20India" target="_blank" rel="noopener noreferrer" aria-label="Open Ahmedabad, Gujarat, India in Google Maps">Ahmedabad, Gujarat, India</a></div></li>
+                        <li><span class="contact-icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></span><div><small>Call</small><a class="contact-link" href="tel:+919586415173">+91 9586415173</a></div></li>
+                        <li><span class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span><div><small>Mail</small><a class="contact-link" href="mailto:arjav.devios@gmail.com">arjav.devios@gmail.com</a></div></li>
+                    </ul>
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/arjav-prajapati-3535a2181/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/arjav208/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/pr_arjav2022/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/arjav_prajapati" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
+                    </div>
+                    <div class="contact-cv">
+                        <span class="about-orb about-orb-1" aria-hidden="true"></span>
+                        <h3>Prefer a résumé first?</h3>
+                        <p>Download my CV for a quick overview of experience, skills and shipped apps.</p>
+                        <a href="assets/Arjav_Prajapati_iOS_Developer_Resume.pdf" download class="btn btn-light about-cta"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
                     </div>
                 </div>
-                <div class="col-lg-7 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <p class="mb-4">If you’re hiring for an iOS role or would like to discuss a product, send a message below. Your email app will open a draft addressed to <a href="mailto:arjav.devios@gmail.com">arjav.devios@gmail.com</a>.</p>
-                    <form id="contactForm">
-                        <div class="row g-3">
-                            <div class="col-md-6"><div class="form-floating"><input type="text" class="form-control" id="name" placeholder="Name" required><label for="name">Name</label></div></div>
-                            <div class="col-md-6"><div class="form-floating"><input type="email" class="form-control" id="email" placeholder="Email" required><label for="email">Email</label></div></div>
-                            <div class="col-12"><div class="form-floating"><input type="text" class="form-control" id="subject" placeholder="Subject" required><label for="subject">Subject</label></div></div>
-                            <div class="col-12"><div class="form-floating"><textarea class="form-control" id="message" placeholder="Message" style="height:120px" required></textarea><label for="message">Message</label></div></div>
-                            <div class="col-12"><button class="btn btn-primary py-3 px-5" type="submit">Send Message</button></div>
-                        </div>
-                    </form>
+                <div class="col-lg-7 reveal" style="--d:150ms">
+                    <div class="contact-card h-100">
+                        <p class="mb-4 text-muted">If you’re hiring for an iOS role or would like to discuss a product, send a message below. Your email app will open a draft addressed to <a href="mailto:arjav.devios@gmail.com">arjav.devios@gmail.com</a>.</p>
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6"><div class="form-floating"><input type="text" class="form-control" id="name" placeholder="Name" required><label for="name">Name</label></div></div>
+                                <div class="col-md-6"><div class="form-floating"><input type="email" class="form-control" id="email" placeholder="Email" required><label for="email">Email</label></div></div>
+                                <div class="col-12"><div class="form-floating"><input type="text" class="form-control" id="subject" placeholder="Subject" required><label for="subject">Subject</label></div></div>
+                                <div class="col-12"><div class="form-floating"><textarea class="form-control" id="message" placeholder="Message" style="height:170px" required></textarea><label for="message">Message</label></div></div>
+                                <div class="col-12"><button class="btn btn-primary hero-btn" type="submit">Send Message <i class="fa fa-paper-plane ms-2" aria-hidden="true"></i></button></div>
+                            </div>
+                        </form>
+                    </div>
                 </div>
             </div>
         </div>
@@ -687,13 +862,14 @@
     <a href="#home" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
 
     <!-- Scripts -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="lib/wow/wow.min.js"></script>
     <script src="lib/easing/easing.min.js"></script>
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
     <script src="lib/lightbox/js/lightbox.min.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/ui.js" defer></script>
     <script>
         const copyCvButton = document.getElementById("copyCvLink");
         const copyCvStatus = document.getElementById("copyCvStatus");

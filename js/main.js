@@ -79,6 +79,7 @@
         var activeLink = null;
 
         $navbar.toggleClass('navbar-visible', scrollTop > 300);
+        $navbar.toggleClass('nav-scrolled', scrollTop > 10);
 
         $navLinks.each(function () {
             var $target = $(this.hash);
@@ -138,21 +139,6 @@
     });
     
 
-    $(".expertise-carousel").owlCarousel({
-        autoplay: !window.matchMedia('(prefers-reduced-motion: reduce)').matches,
-        autoplayTimeout: 4500,
-        autoplayHoverPause: true,
-        smartSpeed: 700,
-        margin: 24,
-        dots: true,
-        loop: true,
-        responsive: {
-            0: { items: 1 },
-            768: { items: 2 },
-            1200: { items: 3 }
-        }
-    });
-
     $(".portfolio-carousel").owlCarousel({
         autoplay: !window.matchMedia('(prefers-reduced-motion: reduce)').matches,
         autoplayTimeout: 5500,
@@ -163,8 +149,8 @@
         loop: true,
         responsive: {
             0: { items: 1 },
-            768: { items: 2 },
-            1200: { items: 3 }
+            640: { items: 2 },
+            992: { items: 3 }
         }
     });
 
@@ -257,6 +243,10 @@
                 }).text(($appStoreLink.attr('data-action-label') || 'View on App Store') + ' ');
                 $('<i>', { class: 'fa fa-external-link-alt', 'aria-hidden': 'true' }).appendTo($action);
                 $body.append($action);
+            } else if ($source.find('.portfolio-note').length) {
+                $('<span>', { class: 'portfolio-note mt-auto' })
+                    .text($source.find('.portfolio-note').text().trim())
+                    .appendTo($body);
             }
 
             $card.append($imageLink, $body);
@@ -270,16 +260,43 @@
     };
     $('#viewAllProjects').on('click', populateProjectGallery);
 
-
-    // Testimonials carousel
-    $(".testimonial-carousel").owlCarousel({
-        autoplay: true,
-        smartSpeed: 1000,
-        items: 1,
-        dots: true,
-        loop: true,
-    });
-
-    
 })(jQuery);
 
+
+
+// Scroll reveal + count-up (no dependencies)
+(function () {
+    "use strict";
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var els = document.querySelectorAll('.reveal');
+    if (reduce || !('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('in'); });
+        return;
+    }
+    document.documentElement.classList.add('js-reveal');
+
+    var countUp = function (el) {
+        var target = parseFloat(el.getAttribute('data-count'));
+        var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+        var start = null, duration = 1400;
+        var step = function (ts) {
+            if (start === null) { start = ts; }
+            var p = Math.min((ts - start) / duration, 1);
+            var eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = (target * eased).toFixed(decimals);
+            if (p < 1) { requestAnimationFrame(step); }
+        };
+        requestAnimationFrame(step);
+    };
+
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) { return; }
+            entry.target.classList.add('in');
+            entry.target.querySelectorAll('[data-count]').forEach(countUp);
+            io.unobserve(entry.target);
+        });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    els.forEach(function (el) { io.observe(el); });
+})();

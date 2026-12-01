@@ -5,162 +5,388 @@
     <meta charset="utf-8">
     <title>Case Studies | Arjav Prajapati · Senior iOS Developer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A process-focused look at product analytics, App Store optimization, iOS security, SSO, enterprise integrations, CI/CD, navigation, and engineering.">
+    <meta name="description" content="Case studies by Arjav Prajapati, Senior iOS Developer: cross-app SSO, live sports apps, real-time fintech, app stability, CI/CD, security and product analytics.">
+    <link href="img/favicon.ico" rel="icon">
+    <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link rel="canonical" href="https://arjav208.github.io/case-studies.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Case Studies | Arjav Prajapati · Senior iOS Developer">
+    <meta property="og:description" content="Native iOS engineering, navigation, security, CI/CD, SSO and product analytics.">
+    <meta property="og:url" content="https://arjav208.github.io/case-studies.html">
+    <meta property="og:image" content="https://arjav208.github.io/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
 </head>
 
-<body class="case-studies-page">
-    <nav class="case-studies-nav">
-        <div class="container d-flex align-items-center justify-content-between">
-            <a class="case-studies-brand" href="index.html#home">Arjav</a>
-            <div class="d-flex align-items-center gap-3">
-                <a class="case-studies-nav-link" href="index.html#project">Portfolio</a>
-                <a class="btn btn-primary btn-sm" href="index.html#contact">Contact</a>
+<body class="cs-page">
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top site-nav nav-scrolled" aria-label="Main navigation">
+        <div class="container">
+            <span class="nav-side d-none d-lg-block" aria-hidden="true"></span>
+            <button type="button" class="navbar-toggler ms-auto" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarCollapse">
+                <div class="navbar-nav">
+                    <a href="index.html#home" class="nav-item nav-link">Home</a>
+                    <a href="index.html#about" class="nav-item nav-link">About</a>
+                    <a href="index.html#skill" class="nav-item nav-link">Skills</a>
+                    <a href="index.html#project" class="nav-item nav-link">Projects</a>
+                    <a href="case-studies.html" class="nav-item nav-link active" aria-current="page">Case Studies</a>
+                    <a href="index.html#testimonial" class="nav-item nav-link">Testimonials</a>
+                    <a href="index.html#contact" class="nav-item nav-link">Contact</a>
+                </div>
+                <a href="assets/Arjav_Prajapati_iOS_Developer_Resume.pdf" download class="btn btn-primary nav-cta d-lg-none"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
             </div>
+            <span class="nav-side nav-side-end d-none d-lg-flex">
+                <a href="assets/Arjav_Prajapati_iOS_Developer_Resume.pdf" download class="btn btn-primary nav-cta"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
+            </span>
         </div>
     </nav>
 
     <main>
-        <header class="container case-study-hero">
-            <p class="case-study-eyebrow">Case Studies &amp; Product Approach</p>
-            <h1>From product insight to polished iOS experiences.</h1>
-            <p class="case-study-intro">Prioritized for iOS roles: native engineering, navigation, security, and release delivery first, followed by enterprise integrations, product analytics, and App Store growth.</p>
-            <div class="case-study-tags" aria-label="Case study topics">
-                <span>iOS Engineering</span>
-                <span>Navigation &amp; Routing</span>
-                <span>Application Security</span>
-                <span>CI/CD</span>
-                <span>Single Sign-On (SSO)</span>
-                <span>Enterprise Integrations</span>
-                <span>Product Analytics</span>
-                <span>Marketing</span>
-                <span>App Store Optimization (ASO)</span>
+        <header class="cs-hero">
+            <div class="container">
+                <div class="cs-hero-inner">
+                    <nav aria-label="Breadcrumb" class="cs-crumbs"><a href="index.html">Portfolio</a><i class="fas fa-chevron-right" aria-hidden="true"></i><span>Case studies</span></nav>
+                    <span class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>Real work, real results</span>
+                    <h1 class="hero-title">How I build, secure and <span class="hl">ship iOS products</span></h1>
+                    <p class="hero-lead">Nine short case studies from my work at Yellow Panther and Brainvire: what the problem was, how I approached it, and what it delivered. Use the filters to jump to what matters to you.</p>
+                    <dl class="hero-stats">
+                        <div><dt>5–10</dt><dd>Apps on one SSO</dd></div>
+                        <div><dt>99.8%+</dt><dd>Crash-free sessions</dd></div>
+                        <div><dt>100+</dt><dd>Sports brands on Roar Hunt</dd></div>
+                        <div><dt>60fps</dt><dd>Real-time fintech UI</dd></div>
+                    </dl>
+                </div>
             </div>
         </header>
 
-        <section class="container case-study-section" aria-label="Case study approaches">
-            <div class="case-study-grid">
-                <article class="case-study-card">
-                    <div class="case-study-card-icon"><i class="fa fa-mobile-alt" aria-hidden="true"></i></div>
-                    <p class="case-study-label">01 · iOS Engineering</p>
-                    <h2>Take user needs from design to release.</h2>
-                    <p class="case-study-summary">Build native features that balance a polished interface with maintainable implementation and dependable behavior.</p>
-                    <h3>Approach</h3>
-                    <ul>
-                        <li>Translate product and design requirements into clear technical tasks.</li>
-                        <li>Build with Swift, UIKit, or SwiftUI using maintainable architecture and predictable state.</li>
-                        <li>Integrate APIs, test key flows, and refine features through release feedback.</li>
-                    </ul>
-                    <p class="case-study-output"><strong>Typical output:</strong> release-ready features aligned with user needs and product goals.</p>
+        <section class="section cs-section" aria-labelledby="cs-heading">
+            <div class="container">
+                <div class="cs-toolbar reveal">
+                    <h2 id="cs-heading" class="visually-hidden">All case studies</h2>
+                    <div class="cs-filters" role="group" aria-label="Filter case studies by topic">
+                        <button type="button" class="cs-filter active" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="cs-filter" data-filter="security" aria-pressed="false">Security &amp; Auth</button>
+                        <button type="button" class="cs-filter" data-filter="realtime" aria-pressed="false">Real-time</button>
+                        <button type="button" class="cs-filter" data-filter="quality" aria-pressed="false">Quality &amp; Release</button>
+                        <button type="button" class="cs-filter" data-filter="engineering" aria-pressed="false">Engineering</button>
+                        <button type="button" class="cs-filter" data-filter="growth" aria-pressed="false">Product &amp; Growth</button>
+                    </div>
+                    <p class="cs-count" id="csCount" role="status" aria-live="polite">Showing 9 case studies</p>
+                </div>
+                <div class="cs-grid" id="csGrid">
+                <article class="cs-card reveal" data-cat="security" style="--d:50ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-sign-in-alt" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Security &amp; Auth</span>
+                    </div>
+                    <h3>One sign-in across an app ecosystem</h3>
+                    <p class="cs-summary">A centralized single sign-on (SSO) architecture shared by several connected apps.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>An ecosystem of 5–10 apps needed one secure sign-in instead of a separate login in every app.</dd>
+                        <dt>Approach</dt><dd><ul><li>Used OAuth 2.0 with Microsoft Entra ID (OpenID Connect) as the identity provider.</li><li>Shared sessions securely between apps with Keychain Groups, with Face ID / Touch ID for fast re-entry.</li><li>Planned app registrations, redirect routes and least-privilege access for each client.</li><li>Integrated Dynamics 365 and Brevo through their documented APIs and approved authentication methods.</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>A consistent sign-in across 5–10 apps, with controlled access to connected business services.</p></div>
+                    <div class="cs-tags"><span>OAuth 2.0</span><span>OIDC</span><span>Keychain Groups</span><span>Biometrics</span></div>
                 </article>
-
-                <article class="case-study-card">
-                    <div class="case-study-card-icon"><i class="fa fa-project-diagram" aria-hidden="true"></i></div>
-                    <p class="case-study-label">02 · Navigation &amp; Routing</p>
-                    <h2>Keep app journeys predictable.</h2>
-                    <p class="case-study-summary">Design navigation that remains understandable across screens, entry points, and changing user state.</p>
-                    <h3>Approach</h3>
-                    <ul>
-                        <li>Define clear routes and transitions for core user journeys.</li>
-                        <li>Handle deep links, authentication state, and back navigation consistently.</li>
-                        <li>Test navigation paths, edge cases, and restoration across app states.</li>
-                    </ul>
-                    <p class="case-study-output"><strong>Typical output:</strong> consistent routing from in-app actions and external entry points.</p>
+                <article class="cs-card reveal" data-cat="realtime" style="--d:150ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-futbol" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Real-time</span>
+                    </div>
+                    <h3>Live sports apps built for peak moments</h3>
+                    <p class="cs-summary">Fan apps for Team GB (Olympics), BNP Paribas, LNB and Premier Padel, plus the Roar Hunt platform.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>Traffic spikes during live events, and fans expect scores and updates with no lag.</dd>
+                        <dt>Approach</dt><dd><ul><li>Built with Swift, SwiftUI and UIKit using MVVM-C and Clean Architecture.</li><li>Delivered live scores, match events, standings and push notifications over MQTT and REST for low-latency updates (LNB).</li><li>Loaded content dynamically so screens stay fast as data grows.</li><li>Added Firebase Analytics to understand engagement and guide improvements.</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>Roar Hunt powers 100+ global sports brands. LNB has reached 54K+ first-time downloads since 2021, with 99.95% crash-free sessions and an 11.7% product-page conversion rate (App Store Connect and Crashlytics, Nov 2026).</p></div>
+                    <div class="cs-tags"><span>Swift</span><span>MQTT</span><span>REST</span><span>Firebase</span></div>
                 </article>
-
-                <article class="case-study-card">
-                    <div class="case-study-card-icon"><i class="fa fa-shield-alt" aria-hidden="true"></i></div>
-                    <p class="case-study-label">03 · Application Security</p>
-                    <h2>Build security into the mobile lifecycle.</h2>
-                    <p class="case-study-summary">Protect app communication and sensitive data with controls appropriate to the product’s risks and requirements.</p>
-                    <h3>Approach</h3>
-                    <ul>
-                        <li>Use secure transport and assess TLS certificate pinning (often called SSL pinning) against the threat model and certificate-rotation needs.</li>
-                        <li>Protect credentials with platform-secure storage and avoid embedding sensitive secrets in the app.</li>
-                        <li>Triage dependency and configuration vulnerabilities, prioritize fixes, and verify remediation before release.</li>
-                    </ul>
-                    <p class="case-study-output"><strong>Typical output:</strong> a documented security baseline and a repeatable remediation workflow.</p>
+                <article class="cs-card reveal" data-cat="realtime" style="--d:250ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Real-time</span>
+                    </div>
+                    <h3>Low-latency fintech modules</h3>
+                    <p class="cs-summary">Trading and wealth-management features for 5paisa and IIFL.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>Market data changes every second, and money movement needs strict security.</dd>
+                        <dt>Approach</dt><dd><ul><li>Streamed real-time stock ticker updates over WebSockets.</li><li>Built secure fund transactions, KYC verification and Face ID / Touch ID login.</li><li>Applied data encryption and financial security standards throughout.</li><li>Kept features modular with MVVM and covered them with unit tests.</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>Smooth 60fps UI under live market feeds, with high unit-test coverage.</p></div>
+                    <div class="cs-tags"><span>WebSockets</span><span>Core Data</span><span>XCTest</span><span>Biometrics</span></div>
                 </article>
-
-                <article class="case-study-card">
-                    <div class="case-study-card-icon"><i class="fa fa-code-branch" aria-hidden="true"></i></div>
-                    <p class="case-study-label">04 · CI/CD &amp; Release Engineering</p>
-                    <h2>Make releases repeatable and reviewable.</h2>
-                    <p class="case-study-summary">Automate routine checks so teams can ship consistently while keeping release decisions visible and controlled.</p>
-                    <h3>Approach</h3>
-                    <ul>
-                        <li>Run builds, tests, and quality checks automatically on changes.</li>
-                        <li>Separate environments and handle signing credentials through protected pipeline settings.</li>
-                        <li>Use clear approval and release gates before distributing a build.</li>
-                    </ul>
-                    <p class="case-study-output"><strong>Typical output:</strong> traceable builds with consistent quality and release steps.</p>
+                <article class="cs-card reveal" data-cat="quality" style="--d:350ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-heartbeat" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Quality &amp; Release</span>
+                    </div>
+                    <h3>Keeping releases stable</h3>
+                    <p class="cs-summary">A monitoring and root-cause workflow for high-traffic App Store releases.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>Busy apps can't afford crashes during live events or market hours.</dd>
+                        <dt>Approach</dt><dd><ul><li>Tracked crashes with Firebase Crashlytics and behavior with Mixpanel and Microsoft Clarity.</li><li>Used Root Cause Analysis (RCA) and Xcode Instruments to find and fix the real source of issues.</li><li>Wrote XCTest and XCUITest coverage for key flows, and ran peer code reviews.</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>A 99.8%+ crash-free session rate maintained across high-traffic releases. LNB measures 99.95% crash-free sessions (49 crashes in 105,195 sessions over 30 days).</p></div>
+                    <div class="cs-tags"><span>Crashlytics</span><span>XCTest</span><span>Instruments</span><span>RCA</span></div>
                 </article>
-
-                <article class="case-study-card">
-                    <div class="case-study-card-icon"><i class="fa fa-sign-in-alt" aria-hidden="true"></i></div>
-                    <p class="case-study-label">05 · SSO &amp; Enterprise Integrations</p>
-                    <h2>Unify sign-in across connected apps.</h2>
-                    <p class="case-study-summary">Provide a consistent authentication experience across multiple apps while keeping each service’s permissions and data boundaries clear.</p>
-                    <h3>Approach</h3>
-                    <ul>
-                        <li>Use Microsoft Entra ID (formerly Azure AD) as the identity provider, with OpenID Connect (OIDC) for single sign-on.</li>
-                        <li>Plan app registrations, redirect routes, and least-privilege access for each client.</li>
-                        <li>Protect sessions and integrate with Dynamics 365 and Brevo through their documented APIs and approved authentication methods.</li>
-                    </ul>
-                    <p class="case-study-output"><strong>Typical output:</strong> a consistent multi-app sign-in flow with controlled access to connected business services.</p>
+                <article class="cs-card reveal" data-cat="quality" style="--d:450ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Quality &amp; Release</span>
+                    </div>
+                    <h3>Repeatable, reviewable releases</h3>
+                    <p class="cs-summary">CI/CD that makes shipping routine instead of risky.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>Manual builds are slow and easy to get wrong across several apps.</dd>
+                        <dt>Approach</dt><dd><ul><li>Ran builds, tests and quality checks automatically on every change.</li><li>Separated environments and kept signing credentials in protected pipeline settings.</li><li>Added clear approval gates before a build is distributed.</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>Traceable builds with consistent quality checks and release steps, ending in smooth App Store deployments.</p></div>
+                    <div class="cs-tags"><span>CI/CD</span><span>Azure DevOps</span><span>Bitbucket</span><span>App Store</span></div>
                 </article>
-
-                <article class="case-study-card">
-                    <div class="case-study-card-icon"><i class="fa fa-chart-line" aria-hidden="true"></i></div>
-                    <p class="case-study-label">06 · Product Analytics</p>
-                    <h2>Track user journeys and find friction.</h2>
-                    <p class="case-study-summary">Measure how people move through key app journeys, then use behavioral insights to guide product improvements.</p>
-                    <h3>Approach</h3>
-                    <ul>
-                        <li>Map journeys such as onboarding, activation, and conversion, with a consistent event and property plan.</li>
-                        <li>Use Firebase Analytics (Google Analytics for Firebase) or Mixpanel for event funnels and retention; complement with Microsoft Clarity session insights where applicable.</li>
-                        <li>Validate event quality, respect privacy and consent requirements, and use funnel drop-offs to prioritize improvements.</li>
-                    </ul>
-                    <p class="case-study-output"><strong>Typical output:</strong> documented journey tracking, reliable funnel insights, and a prioritized product-improvement backlog.</p>
+                <article class="cs-card reveal" data-cat="engineering" style="--d:550ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-project-diagram" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Engineering</span>
+                    </div>
+                    <h3>Architecture and navigation that scale</h3>
+                    <p class="cs-summary">Predictable structure and routing as apps and teams grow.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>Without clear structure, screens, deep links and auth state become hard to follow.</dd>
+                        <dt>Approach</dt><dd><ul><li>Used MVVM-C coordinators to keep routing out of view code.</li><li>Handled deep links, authentication state and back navigation consistently.</li><li>Followed SOLID principles and SwiftLint, and passed rigorous client code reviews (Recce, UK).</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>Consistent routing from in-app actions and external links, and clean code that passed client review.</p></div>
+                    <div class="cs-tags"><span>MVVM-C</span><span>Clean Architecture</span><span>SOLID</span><span>SwiftLint</span></div>
                 </article>
-
-                <article class="case-study-card">
-                    <div class="case-study-card-icon"><i class="fa fa-bullhorn" aria-hidden="true"></i></div>
-                    <p class="case-study-label">07 · Marketing &amp; ASO</p>
-                    <h2>Connect search intent with product value.</h2>
-                    <p class="case-study-summary">Help people understand what an app does before they download it by aligning its store presence with the product experience.</p>
-                    <h3>Approach</h3>
-                    <ul>
-                        <li>Research audience needs, relevant search terms, and category positioning.</li>
-                        <li>Align App Store metadata and screenshots with the app’s actual features.</li>
-                        <li>Use store-page metrics to guide ongoing messaging and creative iteration.</li>
-                    </ul>
-                    <p class="case-study-output"><strong>Typical output:</strong> a repeatable discover, communicate, measure, and refine workflow.</p>
+                <article class="cs-card reveal" data-cat="security" style="--d:650ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Security &amp; Auth</span>
+                    </div>
+                    <h3>A practical mobile security baseline</h3>
+                    <p class="cs-summary">Protecting data and traffic based on each product's real risks.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>Apps handling accounts, payments and personal data need protection from day one.</dd>
+                        <dt>Approach</dt><dd><ul><li>Pinned server trust to public-key hashes (with a backup pin for safe rotation) so traffic can't be intercepted, even on hostile networks.</li><li>Encrypted sensitive data with AES-GCM, kept keys in the Keychain and secrets out of the app bundle.</li><li>Enforced SwiftLint in CI and documented public APIs with <code>///</code> comments, so code stays consistent and easy to review.</li><li>Triaged dependency and configuration issues, prioritized fixes and verified them before release.</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>A documented security baseline, pinned and encrypted data paths, and a repeatable fix-and-verify workflow.</p></div>
+                    <div class="cs-tags"><span>SSL pinning</span><span>AES-GCM</span><span>Keychain</span><span>SwiftLint</span></div>
                 </article>
+                <article class="cs-card reveal" data-cat="growth" style="--d:750ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-bullhorn" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Product &amp; Growth</span>
+                    </div>
+                    <h3>From analytics to App Store growth</h3>
+                    <p class="cs-summary">Using data to find friction, then telling the product story clearly.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>Teams need to know where users drop off and why people choose to download.</dd>
+                        <dt>Approach</dt><dd><ul><li>Mapped onboarding, activation and conversion journeys with a consistent event plan in Firebase Analytics and Mixpanel.</li><li>Used Microsoft Clarity session insights and funnel drop-offs to prioritize improvements, while respecting privacy and consent.</li><li>Aligned App Store metadata and screenshots with real features, and tracked store metrics to iterate.</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>A prioritized improvement backlog and a repeatable discover, communicate, measure and refine loop.</p></div>
+                    <div class="cs-tags"><span>Firebase Analytics</span><span>Mixpanel</span><span>Clarity</span><span>ASO</span></div>
+                </article>
+                <article class="cs-card cs-wide reveal" data-cat="growth" style="--d:50ms">
+                    <div class="cs-card-top">
+                        <span class="cs-card-icon"><i class="fas fa-coins" aria-hidden="true"></i></span>
+                        <span class="cs-chip">Product &amp; Growth</span>
+                    </div>
+                    <h3>A top-grossing subscription utility</h3>
+                    <p class="cs-summary">iMote, a universal Smart TV remote that competes in one of the busiest App Store categories.</p>
+                    <dl class="cs-detail">
+                        <dt>Context</dt><dd>A subscription-based utility app needed to work with many TV brands and keep users engaged in a crowded category.</dd>
+                        <dt>Approach</dt><dd><ul><li>Built Wi-Fi device discovery for Android TV, Google TV, Roku, Fire TV, Samsung, LG, Vizio, Sony, TCL and more.</li><li>Delivered remote navigation, touchpad gestures, keyboard input, media controls, casting and screen mirroring.</li><li>Optimized performance and used Firebase Analytics for data-driven improvements to engagement and retention.</li></ul></dd>
+                    </dl>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>Estimated 100K–500K downloads and $500K–$1M revenue in a month, ranked #29 in US Top Grossing Utilities (Sensor Tower estimates, Nov 2026).</p></div>
+                    <div class="cs-tags"><span>Swift</span><span>Wi-Fi discovery</span><span>Casting</span><span>Firebase Analytics</span></div>
+                </article>
+                </div>
             </div>
         </section>
 
-        <section class="container case-study-context">
-            <div>
-                <p class="case-study-eyebrow">Portfolio context</p>
-                <h2>Experience across sports, booking, finance, and consumer apps.</h2>
-                <p>Examples in the portfolio include sports and live-event apps such as LNB, ISU – Home of Skating, Premier Padel, Team GB, and BNP Paribas Open, as well as Assila Air for private-flight booking.</p>
+        <section class="section cs-code-section" aria-labelledby="code-heading">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Clean, secure code</span>
+                    <h2 class="section-title" id="code-heading">Code I'd be happy to <span class="hl">have reviewed</span></h2>
+                    <p class="text-muted mb-0">Small, documented types that are easy to read, test and audit. These are illustrative samples written to show my coding style, not client code.</p>
+                </div>
+                <div class="row g-4 align-items-start">
+                    <div class="col-lg-5 reveal" style="--d:50ms">
+                        <ul class="code-points">
+                            <li><span><i class="fas fa-lock" aria-hidden="true"></i></span><div><strong>SSL / TLS pinning</strong>Trust only known public keys, with a backup pin so certificate rotation never locks users out.</div></li>
+                            <li><span><i class="fas fa-key" aria-hidden="true"></i></span><div><strong>Encryption &amp; decryption</strong>AES-256-GCM authenticated encryption through CryptoKit. Keys live in the Keychain, never in code.</div></li>
+                            <li><span><i class="fas fa-book" aria-hidden="true"></i></span><div><strong>Documentation comments</strong>Every public API has a <code>///</code> comment with parameters and thrown errors, so Xcode Quick Help just works.</div></li>
+                            <li><span><i class="fas fa-broom" aria-hidden="true"></i></span><div><strong>SwiftLint in CI</strong>Style, no force unwraps and missing-docs rules run on every change with <code>--strict</code>, so quality is automatic.</div></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-7 reveal" style="--d:150ms">
+                        <div class="code-window">
+                            <div class="code-tabs" role="tablist" aria-label="Code samples">
+                                <button type="button" class="code-tab active" role="tab" id="tab-code-1" aria-controls="code-1" aria-selected="true">SSL pinning</button>
+                                <button type="button" class="code-tab" role="tab" id="tab-code-2" aria-controls="code-2" aria-selected="false">Encrypt / decrypt</button>
+                                <button type="button" class="code-tab" role="tab" id="tab-code-3" aria-controls="code-3" aria-selected="false">SwiftLint</button>
+                            </div>
+                            <div class="code-pane active" id="code-1" role="tabpanel" aria-labelledby="tab-code-1">
+                                <div class="code-bar"><i></i><i></i><i></i><span>PinnedSessionDelegate.swift</span><button type="button" class="code-copy" data-copy-target="code-1"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
+                                <pre><code data-lang="swift">import CryptoKit
+import Foundation
+
+/// Trusts a server only when its public key matches a pinned hash.
+///
+/// Always ship a backup pin so certificates can be rotated safely.
+final class PinnedSessionDelegate: NSObject, URLSessionDelegate {
+
+    /// Base64-encoded SHA-256 hashes of the trusted public keys.
+    private let pinnedHashes: Set&lt;String&gt;
+
+    /// Creates a delegate that trusts only the given public keys.
+    /// - Parameter pinnedHashes: Hashes of the public keys to trust.
+    init(pinnedHashes: Set&lt;String&gt;) {
+        self.pinnedHashes = pinnedHashes
+    }
+
+    func urlSession(
+        _ session: URLSession,
+        didReceive challenge: URLAuthenticationChallenge,
+        completionHandler: @escaping (URLSession.AuthChallengeDisposition, URLCredential?) -&gt; Void
+    ) {
+        guard let trust = challenge.protectionSpace.serverTrust,
+              SecTrustEvaluateWithError(trust, nil),
+              isPinned(trust) else {
+            completionHandler(.cancelAuthenticationChallenge, nil)
+            return
+        }
+        completionHandler(.useCredential, URLCredential(trust: trust))
+    }
+
+    /// Returns `true` when the leaf certificate's public key is pinned.
+    private func isPinned(_ trust: SecTrust) -&gt; Bool {
+        guard let chain = SecTrustCopyCertificateChain(trust) as? [SecCertificate],
+              let leaf = chain.first,
+              let key = SecCertificateCopyKey(leaf),
+              let data = SecKeyCopyExternalRepresentation(key, nil) as Data? else {
+            return false
+        }
+        let hash = Data(SHA256.hash(data: data)).base64EncodedString()
+        return pinnedHashes.contains(hash)
+    }
+}</code></pre>
+                            </div>
+                            <div class="code-pane" id="code-2" role="tabpanel" aria-labelledby="tab-code-2" hidden>
+                                <div class="code-bar"><i></i><i></i><i></i><span>DataVault.swift</span><button type="button" class="code-copy" data-copy-target="code-2"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
+                                <pre><code data-lang="swift">import CryptoKit
+import Foundation
+
+/// Encrypts and decrypts data with AES-256-GCM (authenticated encryption).
+///
+/// The key must come from the Keychain, never from source code.
+struct DataVault {
+
+    /// Errors thrown when a payload cannot be produced.
+    enum VaultError: Error {
+        case sealingFailed
+    }
+
+    private let key: SymmetricKey
+
+    /// Creates a vault that uses the given symmetric key.
+    init(key: SymmetricKey) {
+        self.key = key
+    }
+
+    /// Encrypts `plaintext` and returns nonce, ciphertext and tag.
+    /// - Throws: ``VaultError/sealingFailed`` when no payload is produced.
+    func encrypt(_ plaintext: Data) throws -&gt; Data {
+        let sealedBox = try AES.GCM.seal(plaintext, using: key)
+        guard let combined = sealedBox.combined else {
+            throw VaultError.sealingFailed
+        }
+        return combined
+    }
+
+    /// Decrypts a payload created by ``encrypt(_:)``.
+    /// - Throws: A CryptoKit error if the payload is malformed
+    ///   or has been tampered with.
+    func decrypt(_ payload: Data) throws -&gt; Data {
+        let sealedBox = try AES.GCM.SealedBox(combined: payload)
+        return try AES.GCM.open(sealedBox, using: key)
+    }
+}</code></pre>
+                            </div>
+                            <div class="code-pane" id="code-3" role="tabpanel" aria-labelledby="tab-code-3" hidden>
+                                <div class="code-bar"><i></i><i></i><i></i><span>.swiftlint.yml</span><button type="button" class="code-copy" data-copy-target="code-3"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
+                                <pre><code data-lang="yaml"># .swiftlint.yml
+included:
+  - App
+excluded:
+  - Pods
+  - Generated
+
+opt_in_rules:
+  - missing_docs        # document every public API
+  - force_unwrapping    # no `!` in production code
+  - empty_count
+  - sorted_imports
+  - closure_spacing
+
+line_length:
+  warning: 120
+  error: 140
+
+function_body_length:
+  warning: 40
+
+cyclomatic_complexity:
+  warning: 10
+
+# CI step:  swiftlint --strict   (warnings fail the build)</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <a class="btn btn-outline-primary flex-shrink-0" href="index.html#project">Explore featured projects <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a>
+        </section>
+
+        <section class="section cs-cta-wrap">
+            <div class="container">
+                <div class="cs-cta reveal">
+                    <span class="about-orb about-orb-1" aria-hidden="true"></span>
+                    <span class="about-orb about-orb-2" aria-hidden="true"></span>
+                    <div>
+                        <h2>Want to see how this fits your product?</h2>
+                        <p>I'm open to Senior iOS Developer roles (remote, hybrid or on-site) and ready to relocate. Let's talk.</p>
+                    </div>
+                    <div class="cs-cta-actions">
+                        <a class="btn btn-light about-cta" href="index.html#contact">Get in touch <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a>
+                        <a class="btn btn-outline-light about-cta" href="index.html#project">View projects</a>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer class="case-studies-footer">
-        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
-            <span>&copy; Arjav Prajapati · Senior iOS Developer</span>
-            <a href="index.html#home">Back to portfolio</a>
+    <footer class="container-fluid bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom text-secondary" href="index.html#home">Arjav Prajapati</a>, Senior iOS Developer.
+                </div>
+                <div class="col-md-6 text-center text-md-end"><a class="text-white" href="index.html#home">Back to portfolio</a></div>
+            </div>
         </div>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/case-studies.js"></script>
+    <script src="js/ui.js" defer></script>
 </body>
 
 </html>

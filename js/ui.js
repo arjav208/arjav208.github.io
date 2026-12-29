@@ -107,3 +107,28 @@
         }
     });
 })();
+
+// Card entrance: the contents of each card appear one after another when it scrolls into view
+(function () {
+    "use strict";
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) { return; }
+
+    var cards = document.querySelectorAll('.impact-card, .about-highlight, .about-feature, .sk-card, .tl-card, .ex-card, .testimonial-card, .contact-list li, .contact-cv, .contact-card, .cs-card, .code-points li, .edu-subject');
+    var parts = ':scope > :not([aria-hidden="true"]), .sk-chips li, .tl-list li, .ex-tags li, .impact-figures > div, .impact-mini li, .cs-tags span, .ex-stats > div';
+    var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) { return; }
+            entry.target.classList.add('card-in');
+            observer.unobserve(entry.target);
+        });
+    }, { threshold: 0.15 });
+
+    cards.forEach(function (card) {
+        card.querySelectorAll(parts).forEach(function (part, index) {
+            part.classList.add('card-part');
+            part.style.setProperty('--i', Math.min(index, 14));
+        });
+        card.classList.add('card-fx');
+        observer.observe(card);
+    });
+})();

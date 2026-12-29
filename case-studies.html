@@ -19,11 +19,19 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css?v=11" rel="stylesheet">
+    <link href="css/style.css?v=11" rel="stylesheet">
+    <!-- 3D theme: only when motion is allowed and WebGL works; set early to avoid a flash -->
+    <script>
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches && document.createElement('canvas').getContext('webgl2')) {
+            document.documentElement.classList.add('three-on');
+        }
+    </script>
+    <script type="module" src="js/scroll3d.js?v=11" onerror="document.documentElement.classList.remove('three-on')"></script>
 </head>
 
 <body class="cs-page">
+    <a class="skip-link" href="#main">Skip to content</a>
     <nav class="navbar navbar-expand-lg navbar-light fixed-top site-nav nav-scrolled" aria-label="Main navigation">
         <div class="container">
             <span class="nav-side d-none d-lg-block" aria-hidden="true"></span>
@@ -35,6 +43,7 @@
                     <a href="index.html#home" class="nav-item nav-link">Home</a>
                     <a href="index.html#about" class="nav-item nav-link">About</a>
                     <a href="index.html#skill" class="nav-item nav-link">Skills</a>
+                    <a href="index.html#service" class="nav-item nav-link">Expertise</a>
                     <a href="index.html#project" class="nav-item nav-link">Projects</a>
                     <a href="case-studies.html" class="nav-item nav-link active" aria-current="page">Case Studies</a>
                     <a href="index.html#testimonial" class="nav-item nav-link">Testimonials</a>
@@ -48,10 +57,10 @@
         </div>
     </nav>
 
-    <main>
+    <main id="main">
         <header class="cs-hero">
             <div class="container">
-                <div class="cs-hero-inner">
+                <div class="cs-hero-inner" data-shape="phone">
                     <nav aria-label="Breadcrumb" class="cs-crumbs"><a href="index.html">Portfolio</a><i class="fas fa-chevron-right" aria-hidden="true"></i><span>Case studies</span></nav>
                     <span class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>Real work, real results</span>
                     <h1 class="hero-title">How I build, secure and <span class="hl">ship iOS products</span></h1>
@@ -204,7 +213,7 @@
                         <dt>Context</dt><dd>A subscription-based utility app needed to work with many TV brands and keep users engaged in a crowded category.</dd>
                         <dt>Approach</dt><dd><ul><li>Built Wi-Fi device discovery for Android TV, Google TV, Roku, Fire TV, Samsung, LG, Vizio, Sony, TCL and more.</li><li>Delivered remote navigation, touchpad gestures, keyboard input, media controls, casting and screen mirroring.</li><li>Optimized performance and used Firebase Analytics for data-driven improvements to engagement and retention.</li></ul></dd>
                     </dl>
-                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>Estimated 100K–500K downloads and $500K–$1M revenue in a month, ranked #29 in US Top Grossing Utilities (Sensor Tower estimates, Nov 2026).</p></div>
+                    <div class="cs-outcome"><i class="fas fa-check-circle" aria-hidden="true"></i><p><strong>Outcome</strong>Estimated 100K–500K downloads and $500K–$1M revenue in a month, ranked #35 in US Top Grossing Utilities (Sensor Tower estimates, Nov 2026).</p></div>
                     <div class="cs-tags"><span>Swift</span><span>Wi-Fi discovery</span><span>Casting</span><span>Firebase Analytics</span></div>
                 </article>
                 </div>
@@ -213,7 +222,7 @@
 
         <section class="section cs-code-section" aria-labelledby="code-heading">
             <div class="container">
-                <div class="section-head reveal">
+                <div class="section-head reveal" data-shape="stack">
                     <span class="section-eyebrow">Clean, secure code</span>
                     <h2 class="section-title" id="code-heading">Code I'd be happy to <span class="hl">have reviewed</span></h2>
                     <p class="text-muted mb-0">Small, documented types that are easy to read, test and audit. These are illustrative samples written to show my coding style, not client code.</p>
@@ -244,7 +253,7 @@ import Foundation
 /// Always ship a backup pin so certificates can be rotated safely.
 final class PinnedSessionDelegate: NSObject, URLSessionDelegate {
 
-    /// Base64-encoded SHA-256 hashes of the trusted public keys.
+    /// Base64-encoded SHA-256 hashes of the trusted keys' SubjectPublicKeyInfo (SPKI).
     private let pinnedHashes: Set&lt;String&gt;
 
     /// Creates a delegate that trusts only the given public keys.
@@ -272,11 +281,35 @@ final class PinnedSessionDelegate: NSObject, URLSessionDelegate {
         guard let chain = SecTrustCopyCertificateChain(trust) as? [SecCertificate],
               let leaf = chain.first,
               let key = SecCertificateCopyKey(leaf),
-              let data = SecKeyCopyExternalRepresentation(key, nil) as Data? else {
+              let data = SecKeyCopyExternalRepresentation(key, nil) as Data?,
+              let header = spkiHeader(for: key) else {
             return false
         }
-        let hash = Data(SHA256.hash(data: data)).base64EncodedString()
+        let hash = Data(SHA256.hash(data: header + data)).base64EncodedString()
         return pinnedHashes.contains(hash)
+    }
+
+    /// The ASN.1 header that turns a raw key into SPKI, so hashes match OpenSSL's.
+    /// Returns `nil` for unsupported key types, which rejects the connection.
+    private func spkiHeader(for key: SecKey) -&gt; Data? {
+        guard let info = SecKeyCopyAttributes(key) as? [CFString: Any],
+              let type = info[kSecAttrKeyType] as? String,
+              let bits = info[kSecAttrKeySizeInBits] as? Int else {
+            return nil
+        }
+        let isRSA = type == kSecAttrKeyTypeRSA as String
+        let isEC = type == kSecAttrKeyTypeECSECPrimeRandom as String
+        let hex: String
+        switch bits {
+        case 256 where isEC: hex = "3059301306072a8648ce3d020106082a8648ce3d030107034200"
+        case 2048 where isRSA: hex = "30820122300d06092a864886f70d01010105000382010f00"
+        case 4096 where isRSA: hex = "30820222300d06092a864886f70d01010105000382020f00"
+        default: return nil
+        }
+        let digits = Array(hex)
+        return Data(stride(from: 0, to: digits.count, by: 2).compactMap {
+            UInt8(String(digits[$0...($0 + 1)]), radix: 16)
+        })
     }
 }</code></pre>
                             </div>
@@ -384,9 +417,9 @@ cyclomatic_complexity:
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/case-studies.js"></script>
-    <script src="js/ui.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/case-studies.js?v=11" defer></script>
+    <script src="js/ui.js?v=11" defer></script>
 </body>
 
 </html>

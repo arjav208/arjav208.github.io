@@ -300,3 +300,14 @@
 
     els.forEach(function (el) { io.observe(el); });
 })();
+
+// Years of iOS experience, counted daily from the career start (1 March 2022)
+(function () {
+    "use strict";
+    var years = (Date.now() - new Date(2022, 2, 1).getTime()) / (365.25 * 24 * 60 * 60 * 1000);
+    var value = (Math.floor(years * 10) / 10).toFixed(1); // round down so it never overstates
+    document.querySelectorAll('[data-experience]').forEach(function (el) {
+        el.setAttribute('data-count', value);
+        el.textContent = value;
+    });
+})();

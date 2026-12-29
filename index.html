@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <title>Arjav Prajapati · Senior iOS Developer</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta name="description" content="Senior iOS Developer with 4.5+ years of experience building Swift, UIKit, and SwiftUI apps, scalable architecture, API integrations, and reliable production releases.">
+    <meta name="description" content="Senior iOS Developer with 4.8+ years of experience building Swift, UIKit, and SwiftUI apps, scalable architecture, API integrations, and reliable production releases.">
     <!-- Favicon -->
     <link href="img/favicon.ico" rel="icon">
     <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Arjav Prajapati">
     <meta property="og:title" content="Arjav Prajapati · Senior iOS Developer">
-    <meta property="og:description" content="Senior iOS Developer with 4.5+ years of experience building Swift, UIKit, and SwiftUI apps. 16 apps and products shipped.">
+    <meta property="og:description" content="Senior iOS Developer with 4.8+ years of experience building Swift, UIKit, and SwiftUI apps. 16+ apps and products shipped.">
     <meta property="og:url" content="https://arjav208.github.io/">
     <meta property="og:image" content="https://arjav208.github.io/img/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -34,12 +34,20 @@
     <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
     <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css?v=11" rel="stylesheet">
     <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style.css?v=11" rel="stylesheet">
+    <!-- 3D theme: only when motion is allowed and WebGL works; set early to avoid a flash -->
+    <script>
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches && document.createElement('canvas').getContext('webgl2')) {
+            document.documentElement.classList.add('three-on');
+        }
+    </script>
+    <script type="module" src="js/scroll3d.js?v=11" onerror="document.documentElement.classList.remove('three-on')"></script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <!-- Spinner -->
     <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
         <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
@@ -74,7 +82,8 @@
     </nav>
 
     <!-- Header -->
-    <header class="hero" id="home">
+    <main id="main">
+    <header class="hero" id="home" data-shape="orbit">
         <div class="container">
             <div class="row align-items-center g-5">
                 <div class="col-lg-7 wow fadeInLeft" data-wow-delay="0.1s">
@@ -91,16 +100,16 @@
                     </div>
                     <span id="copyCvStatus" class="small text-muted d-block mt-2" role="status" aria-live="polite"></span>
                     <dl class="hero-stats">
-                        <div><dt><span data-count="4.5" data-decimals="1">4.5</span>+</dt><dd>Years in iOS</dd></div>
+                        <div><dt><span data-experience data-count="4.8" data-decimals="1">4.8</span>+</dt><dd>Years in iOS</dd></div>
                         <div><dt><span data-count="100">100</span>+</dt><dd>Sports brands powered</dd></div>
                         <div><dt><span data-count="99.8" data-decimals="1">99.8</span>%</dt><dd>Crash-free sessions</dd></div>
-                        <div><dt><span data-count="16">16</span></dt><dd>Apps &amp; products</dd></div>
+                        <div><dt><span data-count="16">16</span>+</dt><dd>Apps &amp; products</dd></div>
                     </dl>
                 </div>
                 <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.3s">
                     <div class="hero-visual">
                         <div class="hero-photo">
-                            <img src="img/profile.webp" alt="Arjav Prajapati" width="1024" height="1385">
+                            <img fetchpriority="high" src="img/profile.webp" alt="Arjav Prajapati" width="1024" height="1385">
                         </div>
                         <div class="hero-chip hero-chip-top"><i class="fab fa-swift" aria-hidden="true"></i><span>Swift · SwiftUI · UIKit</span></div>
                         <div class="hero-chip hero-chip-bottom"><i class="fas fa-shield-alt" aria-hidden="true"></i><span>Cross-app SSO · Secure auth</span></div>
@@ -122,7 +131,7 @@
     <!-- Proof of impact -->
     <section class="section impact" id="impact" aria-labelledby="impact-heading">
         <div class="container">
-            <div class="section-head reveal">
+            <div class="section-head reveal" data-shape="bars">
                 <span class="section-eyebrow">Proof of impact</span>
                 <h2 class="section-title" id="impact-heading">Numbers that show the apps <span class="hl">work in the real world</span></h2>
                 <p class="text-muted mb-0">Revenue, user base and stability from apps I've built, taken from App Store Connect, Firebase Crashlytics and Sensor Tower.</p>
@@ -136,9 +145,9 @@
                     <dl class="impact-figures">
                         <div><dt>$500K–$1M</dt><dd>Estimated monthly revenue</dd></div>
                         <div><dt>100K–500K</dt><dd>Estimated monthly downloads</dd></div>
-                        <div><dt>#29</dt><dd>US Top Grossing, Utilities</dd></div>
+                        <div><dt>#35</dt><dd>US Top Grossing, Utilities</dd></div>
                     </dl>
-                    <p class="impact-source">Sensor Tower estimates for November 2026. Approximate, not audited figures.</p>
+                    <p class="impact-source"><a href="https://app.sensortower.com/overview/6477382010?country=US" target="_blank" rel="noopener noreferrer">Sensor Tower</a> estimates for November 2026, rank as of December 29. Approximate, not audited figures.</p>
                 </article>
                 <article class="impact-card reveal" style="--d:100ms">
                     <div class="impact-tag"><i class="fas fa-users" aria-hidden="true"></i>User base</div>
@@ -169,7 +178,7 @@
                     <dl class="impact-figures impact-figures-light">
                         <div><dt>100+</dt><dd>Global sports brands powered by Roar Hunt</dd></div>
                         <div><dt>5–10</dt><dd>Apps sharing one secure SSO</dd></div>
-                        <div><dt>16</dt><dd>Apps and products shipped</dd></div>
+                        <div><dt>16+</dt><dd>Apps and products shipped</dd></div>
                     </dl>
                 </article>
             </div>
@@ -179,7 +188,7 @@
     <!-- About -->
     <section class="container-xxl section" id="about">
         <div class="container">
-            <div class="section-head reveal">
+            <div class="section-head reveal" data-shape="phone">
                 <span class="section-eyebrow">About me</span>
                 <h2 class="section-title">Polished iOS products, from first idea to <span class="hl">App Store release</span></h2>
             </div>
@@ -188,7 +197,7 @@
                     <div class="about-highlight">
                         <span class="about-orb about-orb-1" aria-hidden="true"></span>
                         <span class="about-orb about-orb-2" aria-hidden="true"></span>
-                        <div class="about-years"><span data-count="4.5" data-decimals="1">4.5</span><sup>+</sup></div>
+                        <div class="about-years"><span data-experience data-count="4.8" data-decimals="1">4.8</span><sup>+</sup></div>
                         <p class="about-years-label">years of iOS development</p>
                         <p class="about-highlight-text">I contribute across the iOS lifecycle: solution design, API integration, testing, release and optimization. My focus is maintainable Swift code, dependable performance and quality experiences built with product, design, backend and QA partners.</p>
                         <a class="btn btn-light about-cta" href="case-studies.html">Explore case studies <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a>
@@ -233,7 +242,7 @@
     <!-- Skills & Experience -->
     <div class="container-xxl section" id="skill">
         <div class="container">
-            <div class="section-head reveal">
+            <div class="section-head reveal" data-shape="layers">
                 <span class="section-eyebrow">Skills &amp; experience</span>
                 <h2 class="section-title">Hands-on iOS depth, <span class="hl">proven in production</span></h2>
                 <p class="text-muted mb-0">Native development, architecture, API integration, quality and product delivery.</p>
@@ -291,6 +300,20 @@
                             </article>
                         </div>
                     </div>
+                    <article class="sdlc-card reveal">
+                        <header><span class="sdlc-spin" aria-hidden="true"><i class="fas fa-sync-alt"></i></span><h3>How I deliver iOS apps</h3></header>
+                        <ol class="sdlc-steps">
+                                <li style="--n:0"><span class="sdlc-node"><i class="fas fa-clipboard-list" aria-hidden="true"></i></span><span><strong>Client Requirements</strong>I gather and clarify them directly with clients</span></li>
+                                <li style="--n:1"><span class="sdlc-node"><i class="fas fa-search" aria-hidden="true"></i></span><span><strong>Technical Analysis</strong>I weigh trade-offs with product and backend teams</span></li>
+                                <li style="--n:2"><span class="sdlc-node"><i class="fas fa-pencil-ruler" aria-hidden="true"></i></span><span><strong>Architecture</strong>I build on MVVM-C and Clean Architecture</span></li>
+                                <li style="--n:3"><span class="sdlc-node"><i class="fas fa-calendar-check" aria-hidden="true"></i></span><span><strong>Sprint Delivery</strong>I lead Agile sprints using Jira and Azure DevOps</span></li>
+                                <li style="--n:4"><span class="sdlc-node"><i class="fas fa-code" aria-hidden="true"></i></span><span><strong>Development</strong>I ship features in Swift, SwiftUI and UIKit</span></li>
+                                <li style="--n:5"><span class="sdlc-node"><i class="fas fa-vial" aria-hidden="true"></i></span><span><strong>Testing &amp; Review</strong>I write XCTest and XCUITest, and review code</span></li>
+                                <li style="--n:6"><span class="sdlc-node"><i class="fas fa-rocket" aria-hidden="true"></i></span><span><strong>App Store Release</strong>I run CI/CD and end-to-end deployments</span></li>
+                                <li style="--n:7"><span class="sdlc-node"><i class="fas fa-tools" aria-hidden="true"></i></span><span><strong>Stability</strong>I track Crashlytics and fix root causes</span></li>
+                        </ol>
+                        <div class="sdlc-bar" aria-hidden="true"><span></span></div>
+                    </article>
                 </div>
                 <div class="col-lg-6 reveal" style="--d:100ms">
                     <ul class="nav nav-pills sk-tabs" role="tablist">
@@ -303,7 +326,7 @@
                                 <article class="tl-item">
                                     <div class="tl-card">
                                         <div class="tl-head">
-                                            <span class="tl-badge">YP</span>
+                                            <span class="tl-badge tl-logo"><img src="img/logo-yellowpanther.png" alt="Yellow Panther logo" width="256" height="256" loading="lazy" decoding="async"></span>
                                             <div class="tl-title">
                                                 <h4>Senior iOS Developer</h4>
                                                 <a href="https://yellowpanther.io/" target="_blank" rel="noopener noreferrer">Yellow Panther Pvt. Ltd.</a>
@@ -322,7 +345,7 @@
                                 <article class="tl-item">
                                     <div class="tl-card">
                                         <div class="tl-head">
-                                            <span class="tl-badge tl-badge-alt">BV</span>
+                                            <span class="tl-badge tl-logo"><img src="img/logo-brainvire.png" alt="Brainvire logo" width="180" height="180" loading="lazy" decoding="async"></span>
                                             <div class="tl-title">
                                                 <h4>iOS Developer</h4>
                                                 <a href="https://www.brainvire.com/" target="_blank" rel="noopener noreferrer">Brainvire Infotech Inc.</a>
@@ -344,10 +367,10 @@
                                 <article class="tl-item">
                                     <div class="tl-card">
                                         <div class="tl-head">
-                                            <span class="tl-badge tl-badge-edu"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                                            <span class="tl-badge tl-logo"><img src="img/logo-gtu.png" alt="Gujarat Technological University logo" width="180" height="180" loading="lazy" decoding="async"></span>
                                             <div class="tl-title">
                                                 <h4>Bachelor of Engineering in Information Technology</h4>
-                                                <span class="tl-org">Gujarat Technological University</span>
+                                                <a href="https://www.gtu.ac.in/" target="_blank" rel="noopener noreferrer">Gujarat Technological University</a>
                                             </div>
                                             <span class="tl-date">2018 – 2022</span>
                                         </div>
@@ -355,6 +378,33 @@
                                     </div>
                                 </article>
                             </div>
+                                <div class="edu-orbit" aria-hidden="true">
+                                    <div class="edu-core"><i class="fas fa-graduation-cap"></i></div>
+                                    <div class="edu-ring"><span style="--n:0"><i class="fas fa-project-diagram"></i></span><span style="--n:1"><i class="fas fa-database"></i></span><span style="--n:2"><i class="fas fa-mobile-alt"></i></span><span style="--n:3"><i class="fas fa-shield-alt"></i></span><span style="--n:4"><i class="fas fa-brain"></i></span></div>
+                                </div>
+                                <h3 class="visually-hidden">Core subjects</h3>
+                                <ul class="edu-subjects">
+                                        <li class="edu-subject" style="--n:0">
+                                            <span class="edu-icon"><i class="fas fa-project-diagram" aria-hidden="true"></i></span>
+                                            <div><h5>Data Structures</h5><p>Arrays, trees, graphs and algorithms</p></div>
+                                        </li>
+                                        <li class="edu-subject" style="--n:1">
+                                            <span class="edu-icon"><i class="fas fa-database" aria-hidden="true"></i></span>
+                                            <div><h5>DBMS</h5><p>Data modelling, SQL and transactions</p></div>
+                                        </li>
+                                        <li class="edu-subject" style="--n:2">
+                                            <span class="edu-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></span>
+                                            <div><h5>Mobile Application Development</h5><p>App design, UI and lifecycle</p></div>
+                                        </li>
+                                        <li class="edu-subject" style="--n:3">
+                                            <span class="edu-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span>
+                                            <div><h5>Cyber Security</h5><p>Encryption and secure systems</p></div>
+                                        </li>
+                                        <li class="edu-subject" style="--n:4">
+                                            <span class="edu-icon"><i class="fas fa-brain" aria-hidden="true"></i></span>
+                                            <div><h5>Artificial Intelligence</h5><p>Search, learning and reasoning</p></div>
+                                        </li>
+                                </ul>
                         </div>
                     </div>
                 </div>
@@ -365,7 +415,7 @@
     <!-- Service / Expertise -->
     <div class="container-fluid section section-dark" id="service">
         <div class="container">
-            <div class="section-head reveal">
+            <div class="section-head reveal" data-shape="stack">
                 <span class="section-eyebrow">Expertise</span>
                 <h2 class="section-title">Technical <span class="hl">Expertise</span></h2>
                 <p class="text-muted mb-0">iPhone app engineering, data and AI integrations, secure development, and product-focused delivery.</p>
@@ -410,7 +460,7 @@
                     <span class="ex-icon"><i class="fa fa-chart-line" aria-hidden="true"></i></span>
                     <h3>Data, AI &amp; ML Integration</h3>
                     <p>Connect mobile apps with data and AI/ML capabilities, turning analytical results into useful product experiences.</p>
-                    <ul class="ex-tags"><li>Data analysis</li><li>Data science</li><li>AI / ML</li></ul>
+                    <ul class="ex-tags"><li>Data analysis</li><li>AI / ML</li></ul>
                 </article>
                 <article class="ex-card reveal" style="--d:80ms">
                     <span class="ex-num" aria-hidden="true">04</span>
@@ -424,7 +474,7 @@
                     <span class="ex-icon"><i class="fa fa-users" aria-hidden="true"></i></span>
                     <h3>Product Strategy &amp; Problem-Solving</h3>
                     <p>Partner across teams to solve problems and deliver app improvements aligned with business strategy and performance.</p>
-                    <ul class="ex-tags"><li>Product management</li><li>Business goals</li><li>Agile</li></ul>
+                    <ul class="ex-tags"><li>Business goals</li><li>Agile</li></ul>
                 </article>
                 <article class="ex-card ex-full reveal" style="--d:0ms">
                     <span class="ex-num" aria-hidden="true">06</span>
@@ -449,7 +499,7 @@
     <!-- Projects -->
     <div class="container-xxl section" id="project">
         <div class="container">
-            <div class="row g-4 mb-4 align-items-end reveal">
+            <div class="row g-4 mb-4 align-items-end reveal stage3d" data-shape="grid">
                 <div class="col-lg-8">
                     <span class="section-eyebrow">Selected work</span>
                     <h2 class="section-title mb-2">Featured <span class="hl">Projects</span></h2>
@@ -465,15 +515,15 @@
                 <!-- LNB -->
                 <div class="portfolio-item" data-category="sports" data-metric="54K+ downloads">
                     <div class="portfolio-img">
-                        <img src="img/lnb.webp" class="img-fluid portfolio-image" alt="LNB Basketball" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/lnb.webp" class="img-fluid portfolio-image" alt="LNB Basketball" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>LNB (Ligue Nationale de Basket)</h4>
                                 <p>Live scores, team standings, player statistics, fixtures, and news for French professional basketball.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/lnb.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/lnb/id1566382132"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/lnb.webp" data-lightbox="portfolio" aria-label="Preview image of LNB (Ligue Nationale de Basket)"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/lnb/id1566382132" aria-label="LNB (Ligue Nationale de Basket) on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -481,7 +531,7 @@
                 <!-- ROAR -->
                 <div class="portfolio-item" data-category="sports-tech">
                     <div class="portfolio-img">
-                        <img src="img/roar.webp" class="img-fluid portfolio-image" alt="ROAR AI fan segmentation product" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/roar.webp" class="img-fluid portfolio-image" alt="ROAR AI fan segmentation product" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>ROAR – AI Fan Segmentation</h4>
@@ -497,7 +547,7 @@
                 <!-- HUNT -->
                 <div class="portfolio-item" data-category="sports-tech">
                     <div class="portfolio-img">
-                        <img src="img/hunt.webp" class="img-fluid portfolio-image" alt="HUNT sports content page builder product" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/hunt.webp" class="img-fluid portfolio-image" alt="HUNT sports content page builder product" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>HUNT – Sports Content Platform</h4>
@@ -513,15 +563,15 @@
                 <!-- iMote -->
                 <div class="portfolio-item" data-category="entertainment" data-metric="Top Grossing · Utilities">
                     <div class="portfolio-img">
-                        <img src="img/imote.webp" class="img-fluid portfolio-image" alt="iMote Remote" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/imote.webp" class="img-fluid portfolio-image" alt="iMote Remote" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>iMote – Universal TV Remote</h4>
                                 <p>Control compatible smart TVs, with streaming, casting, and screen-mirroring features.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/imote.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/gb/app/universal-remote-tv-control/id6477382010"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/imote.webp" data-lightbox="portfolio" aria-label="Preview image of iMote – Universal TV Remote"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/gb/app/universal-remote-tv-control/id6477382010" aria-label="iMote – Universal TV Remote on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -529,15 +579,15 @@
                 <!-- Recce -->
                 <div class="portfolio-item" data-category="entertainment">
                     <div class="portfolio-img">
-                        <img src="img/recce.webp" class="img-fluid portfolio-image" alt="Recce Reviews" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/recce.webp" class="img-fluid portfolio-image" alt="Recce Reviews" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Recce – Movie & TV Reviews</h4>
                                 <p>Discover films and series, share reviews with friends, and explore community ratings.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/recce.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/recce-movie-tv-reviews/id6744403307"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/recce.webp" data-lightbox="portfolio" aria-label="Preview image of Recce – Movie &amp; TV Reviews"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/recce-movie-tv-reviews/id6744403307" aria-label="Recce – Movie &amp; TV Reviews on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -545,15 +595,15 @@
                 <!-- iSU -->
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
-                        <img src="img/isu.webp" class="img-fluid portfolio-image" alt="International Skating Union app" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/isu.webp" class="img-fluid portfolio-image" alt="International Skating Union app" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>ISU – Home of Skating</h4>
                                 <p>Official mobile app from the International Skating Union for the global skating community.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/isu.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/isu-home-of-skating-official/id1609077987"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/isu.webp" data-lightbox="portfolio" aria-label="Preview image of ISU – Home of Skating"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/isu-home-of-skating-official/id1609077987" aria-label="ISU – Home of Skating on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -561,14 +611,14 @@
                 <!-- Assila Air -->
                 <div class="portfolio-item" data-category="travel">
                     <div class="portfolio-img">
-                        <img src="img/assila.webp" class="img-fluid portfolio-image" alt="Assila Air" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/assila.webp" class="img-fluid portfolio-image" alt="Assila Air" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Assila Air – Private Jet Booking</h4>
                                 <p>Search and book private flights, then manage bookings and travel details.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/assila.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/assila.webp" data-lightbox="portfolio" aria-label="Preview image of Assila Air – Private Jet Booking"><i class="fa fa-eye"></i></a>
                                 <span class="portfolio-note"><i class="fas fa-archive" aria-hidden="true"></i> No longer on the App Store</span>
                             </div>
                         </div>
@@ -577,15 +627,15 @@
                 <!-- Premier Padel -->
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
-                        <img src="img/padel.webp" class="img-fluid portfolio-image" alt="Premier Padel" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/padel.webp" class="img-fluid portfolio-image" alt="Premier Padel" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Premier Padel – Fan App</h4>
                                 <p>Follow live scores, rankings, schedules, and tournament updates from Premier Padel.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/padel.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/premier-padel/id6504236153"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/padel.webp" data-lightbox="portfolio" aria-label="Preview image of Premier Padel – Fan App"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/premier-padel/id6504236153" aria-label="Premier Padel – Fan App on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -593,15 +643,15 @@
                 <!-- PDF Scanner -->
                 <div class="portfolio-item" data-category="productivity">
                     <div class="portfolio-img">
-                        <img src="img/pdfscan.webp" class="img-fluid portfolio-image" alt="PDF Scanner" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/pdfscan.webp" class="img-fluid portfolio-image" alt="PDF Scanner" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>PDF Scanner – Smart Toolkit</h4>
                                 <p>Scan documents, run OCR, and merge, split, compress, or secure PDF files.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/pdfscan.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/pdf-scanner-scan-documents/id6450445023"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/pdfscan.webp" data-lightbox="portfolio" aria-label="Preview image of PDF Scanner – Smart Toolkit"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/pdf-scanner-scan-documents/id6450445023" aria-label="PDF Scanner – Smart Toolkit on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -609,15 +659,15 @@
                 <!-- Cost Keeper -->
                 <div class="portfolio-item" data-category="finance">
                     <div class="portfolio-img">
-                        <img src="img/costkeeper.webp" class="img-fluid portfolio-image" alt="Cost Keeper" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/costkeeper.webp" class="img-fluid portfolio-image" alt="Cost Keeper" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Cost Keeper – Finance Tracker</h4>
                                 <p>Track budgets, income, expenses, assets, and personal-finance insights.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/costkeeper.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/expense-tracker-moneymap/id6458976090"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/costkeeper.webp" data-lightbox="portfolio" aria-label="Preview image of Cost Keeper – Finance Tracker"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/expense-tracker-moneymap/id6458976090" aria-label="Cost Keeper – Finance Tracker on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -625,15 +675,15 @@
                 <!-- Alokozay -->
                 <div class="portfolio-item" data-category="commerce">
                     <div class="portfolio-img">
-                        <img src="img/alokozay.webp" class="img-fluid portfolio-image" alt="Alokozay" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/alokozay.webp" class="img-fluid portfolio-image" alt="Alokozay" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Alokozay – Online Grocery</h4>
                                 <p>Shop groceries online, browse offers, and arrange home delivery.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/alokozay.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/us/app/alokozayshop-online-grocery/id1551339483"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/alokozay.webp" data-lightbox="portfolio" aria-label="Preview image of Alokozay – Online Grocery"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/us/app/alokozayshop-online-grocery/id1551339483" aria-label="Alokozay – Online Grocery on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -641,15 +691,15 @@
                 <!-- 4Improve -->
                 <div class="portfolio-item" data-category="health">
                     <div class="portfolio-img">
-                        <img src="img/4improve.webp" class="img-fluid portfolio-image" alt="4Improve" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/4improve.webp" class="img-fluid portfolio-image" alt="4Improve" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>4Improve – Health & Wellness</h4>
                                 <p>Support healthy routines with fitness, yoga, nutrition, and habit-tracking features.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/4improve.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/4improve/id1598158109"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/4improve.webp" data-lightbox="portfolio" aria-label="Preview image of 4Improve – Health &amp; Wellness"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/4improve/id1598158109" aria-label="4Improve – Health &amp; Wellness on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -657,14 +707,14 @@
                 <!-- Gatherhall -->
                 <div class="portfolio-item" data-category="communication">
                     <div class="portfolio-img">
-                        <img src="img/gather.webp" class="img-fluid portfolio-image" alt="Gatherhall" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/gather.webp" class="img-fluid portfolio-image" alt="Gatherhall" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Gatherhall – Messenger</h4>
                                 <p>Combine messaging and voice/video calls with Waves, news, and online conference meetings.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/gather.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/gather.webp" data-lightbox="portfolio" aria-label="Preview image of Gatherhall – Messenger"><i class="fa fa-eye"></i></a>
                                 <span class="portfolio-note"><i class="fas fa-archive" aria-hidden="true"></i> No longer on the App Store</span>
                             </div>
                         </div>
@@ -673,15 +723,15 @@
                 <!-- BNP -->
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
-                        <img src="img/bnp.webp" class="img-fluid portfolio-image" alt="BNP Paribas Open" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/bnp.webp" class="img-fluid portfolio-image" alt="BNP Paribas Open" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>BNP Paribas Open – Player Management</h4>
                                 <p>Coordinate tournament logistics, including rides, meals, racquet stringing, profiles, and schedules.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/bnp.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/bnp-paribas-open-official/id6477405597"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/bnp.webp" data-lightbox="portfolio" aria-label="Preview image of BNP Paribas Open – Player Management"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/in/app/bnp-paribas-open-official/id6477405597" aria-label="BNP Paribas Open – Player Management on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -689,15 +739,15 @@
                 <!-- IPO Trends -->
                 <div class="portfolio-item" data-category="finance">
                     <div class="portfolio-img">
-                        <img src="img/ipo.webp" class="img-fluid portfolio-image" alt="IPO Trends" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/ipo.webp" class="img-fluid portfolio-image" alt="IPO Trends" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>IPO Trends – Smart IPO Tracker</h4>
                                 <p>Track IPO details, allotment updates, grey-market premiums, AI insights, and market news.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/ipo.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/us/app/ipo-trend-ipo-allotment-gmp/id6738792695"><i class="fa fa-link"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/ipo.webp" data-lightbox="portfolio" aria-label="Preview image of IPO Trends – Smart IPO Tracker"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="https://apps.apple.com/us/app/ipo-trend-ipo-allotment-gmp/id6738792695" aria-label="IPO Trends – Smart IPO Tracker on the App Store"><i class="fa fa-link"></i></a>
                             </div>
                         </div>
                     </div>
@@ -705,14 +755,14 @@
                 <!-- Team GB -->
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
-                        <img src="img/teamgb.webp" class="img-fluid portfolio-image" alt="Team GB" loading="lazy" decoding="async">
+                        <img width="1000" height="1250" src="img/teamgb.webp" class="img-fluid portfolio-image" alt="Team GB" loading="lazy" decoding="async">
                         <div class="portfolio-overlay">
                             <div class="portfolio-content">
                                 <h4>Team GB – Olympic Fan Experience</h4>
                                 <p>Follow Team GB with live coverage, athlete profiles, medal tables, and event schedules.</p>
                             </div>
                             <div class="portfolio-btn">
-                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/teamgb.webp" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                <a class="btn btn-lg-square btn-outline-light mx-1" href="img/teamgb.webp" data-lightbox="portfolio" aria-label="Preview image of Team GB – Olympic Fan Experience"><i class="fa fa-eye"></i></a>
                                 <span class="portfolio-note"><i class="fas fa-archive" aria-hidden="true"></i> No longer on the App Store</span>
                             </div>
                         </div>
@@ -744,7 +794,7 @@
     <!-- Testimonials -->
     <div class="container-fluid bg-light section" id="testimonial">
         <div class="container">
-            <div class="section-head reveal">
+            <div class="section-head reveal" data-shape="network">
                 <span class="section-eyebrow">Testimonials</span>
                 <h2 class="section-title">What <span class="hl">colleagues</span> say</h2>
                 <p class="text-muted mb-0">Feedback from colleagues and technical leaders I've worked with.</p>
@@ -753,44 +803,48 @@
                 <div class="col-md-6 reveal" style="--d:50ms">
                     <figure class="testimonial-card">
                         <i class="fas fa-quote-right testimonial-mark" aria-hidden="true"></i>
-                        <blockquote>Arjav demonstrates exceptional ownership and technical expertise. His ability to architect scalable solutions and mentor teammates makes him a valuable asset.</blockquote>
+                        <blockquote>Arjav takes real ownership and brings deep technical skill. He designs solutions that scale and helps teammates grow, which makes him a huge asset to any team.</blockquote>
                         <figcaption>
                             <img src="img/sagar.jpg" alt="Sagar Nandha" width="56" height="56" loading="lazy" decoding="async">
                             <span><strong>Sagar Nandha</strong><small>iOS Tech Lead</small></span>
                             <span class="testimonial-company">Yellow Panther</span>
+                            <a class="testimonial-linkedin" href="https://www.linkedin.com/in/sagar-nandha-829555105/" target="_blank" rel="noopener noreferrer" aria-label="Sagar Nandha on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                         </figcaption>
                     </figure>
                 </div>
                 <div class="col-md-6 reveal" style="--d:150ms">
                     <figure class="testimonial-card">
                         <i class="fas fa-quote-right testimonial-mark" aria-hidden="true"></i>
-                        <blockquote>Arjav writes clean, maintainable code and approaches complex challenges with confidence. He actively supports the team through reviews and guidance.</blockquote>
+                        <blockquote>Arjav writes clean, maintainable code and tackles hard problems with confidence. His reviews and guidance lift the whole team.</blockquote>
                         <figcaption>
                             <img src="img/keval.jpg" alt="Keval Patel" width="56" height="56" loading="lazy" decoding="async">
                             <span><strong>Keval Patel</strong><small>Tech Lead</small></span>
                             <span class="testimonial-company">Yellow Panther</span>
+                            <a class="testimonial-linkedin" href="https://www.linkedin.com/in/keval-patel-439956227/" target="_blank" rel="noopener noreferrer" aria-label="Keval Patel on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                         </figcaption>
                     </figure>
                 </div>
                 <div class="col-md-6 reveal" style="--d:250ms">
                     <figure class="testimonial-card">
                         <i class="fas fa-quote-right testimonial-mark" aria-hidden="true"></i>
-                        <blockquote>Arjav has a strong grasp of mobile architecture and delivers reliable, high-performance solutions. His professionalism greatly contributed to our success.</blockquote>
+                        <blockquote>Arjav knows mobile architecture well and delivers fast, dependable solutions. His professionalism played a big part in our success.</blockquote>
                         <figcaption>
-                            <img src="img/testimonial-2.jpg" alt="Subhash Khimani" width="56" height="56" loading="lazy" decoding="async">
+                            <img src="img/subhash.jpg" alt="Subhash Khimani" width="56" height="56" loading="lazy" decoding="async">
                             <span><strong>Subhash Khimani</strong><small>Team Lead</small></span>
                             <span class="testimonial-company">Brainvire</span>
+                            <a class="testimonial-linkedin" href="https://www.linkedin.com/in/subhashkhimani/" target="_blank" rel="noopener noreferrer" aria-label="Subhash Khimani on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                         </figcaption>
                     </figure>
                 </div>
                 <div class="col-md-6 reveal" style="--d:350ms">
                     <figure class="testimonial-card">
                         <i class="fas fa-quote-right testimonial-mark" aria-hidden="true"></i>
-                        <blockquote>Arjav is dependable and results-driven. His attention to detail and dedication to robust applications make him a reliable engineer.</blockquote>
+                        <blockquote>Arjav is an engineer you can count on: focused on results, sharp on detail and committed to building robust apps.</blockquote>
                         <figcaption>
-                            <img src="img/testimonial-3.jpg" alt="Mohak Parmar" width="56" height="56" loading="lazy" decoding="async">
+                            <span class="testimonial-initials" aria-hidden="true">MP</span>
                             <span><strong>Mohak Parmar</strong><small>Team Lead</small></span>
                             <span class="testimonial-company">Brainvire</span>
+                            <a class="testimonial-linkedin" href="https://www.linkedin.com/in/mohak-parmar-csm%C2%AE-622168110/" target="_blank" rel="noopener noreferrer" aria-label="Mohak Parmar on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                         </figcaption>
                     </figure>
                 </div>
@@ -801,7 +855,7 @@
     <!-- Contact -->
     <div class="container-xxl section" id="contact">
         <div class="container">
-            <div class="section-head section-head-wide reveal">
+            <div class="section-head section-head-wide reveal" data-shape="plane">
                 <span class="section-eyebrow">Contact</span>
                 <h2 class="section-title">Let's build something <span class="hl">great</span> together</h2>
                 <p class="text-muted mb-0">Open to remote, hybrid, or on-site Senior iOS Developer roles in Pune, Bengaluru, Gurugram, Hyderabad, Delhi, and Ahmedabad. Ready to relocate.</p>
@@ -844,6 +898,7 @@
         </div>
     </div>
 
+    </main>
     <!-- Footer -->
     <div class="container-fluid bg-dark text-white py-4">
         <div class="container">
@@ -862,14 +917,14 @@
     <a href="#home" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
 
     <!-- Scripts -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/ui.js" defer></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="lib/wow/wow.min.js" defer></script>
+    <script src="lib/easing/easing.min.js" defer></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js" defer></script>
+    <script src="lib/lightbox/js/lightbox.min.js" defer></script>
+    <script src="js/main.js?v=11" defer></script>
+    <script src="js/ui.js?v=11" defer></script>
     <script>
         const copyCvButton = document.getElementById("copyCvLink");
         const copyCvStatus = document.getElementById("copyCvStatus");

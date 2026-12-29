@@ -35,7 +35,7 @@
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css?v=15" rel="stylesheet">
     <!-- Template Stylesheet -->
-    <link href="css/style.css?v=25" rel="stylesheet">
+    <link href="css/style.css?v=32" rel="stylesheet">
     <!-- 3D theme: only when motion is allowed and WebGL works; set early to avoid a flash -->
     <script src="js/three-check.js?v=2"></script>
     <script type="module" src="js/scroll3d.js?v=15"></script>
@@ -45,9 +45,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <!-- Spinner -->
     <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
-            <span class="sr-only">Loading...</span>
-        </div>
+        <canvas id="loaderCanvas" role="img" aria-label="Loading"></canvas>
     </div>
 
     <!-- Navbar -->
@@ -917,10 +915,12 @@
     <script src="lib/wow/wow.min.js" defer></script>
     <script src="lib/easing/easing.min.js" defer></script>
     <script src="lib/lightbox/js/lightbox.min.js" defer></script>
-    <script src="js/main.js?v=15" defer></script>
+    <script type="module" src="js/loader.js?v=10"></script>
+    <script src="js/main.js?v=5" defer></script>
     <script src="js/tunnel.js?v=15" defer></script>
     <script src="js/ui.js?v=15" defer></script>
     <script src="js/no-copy.js?v=2" defer></script>
+    <script src="js/no-inspect.js?v=3" defer></script>
     <script src="js/scroll-fx.js?v=6" defer></script>
     <script src="js/contact.js?v=3" defer></script>
 </body>

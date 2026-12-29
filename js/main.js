@@ -5,9 +5,9 @@
     var spinner = function () {
         setTimeout(function () {
             if ($('#spinner').length > 0) {
-                $('#spinner').removeClass('show');
+                if (!$('#spinner').data('running')) $('#spinner').removeClass('show');
             }
-        }, 1);
+        }, 4500); // fallback: js/loader.js normally closes it first
     };
     spinner();
     

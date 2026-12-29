@@ -3499,3 +3499,9 @@ img, a { -webkit-user-drag: none; }
 /* Hero name and job title in plain white on the dark theme */
 .three-on .hero .name-fx .name-last > span { background: none; -webkit-text-fill-color: #FFFFFF; color: #FFFFFF; animation: none; }
 .three-on .hero .hero-role { color: #FFFFFF; }
+
+/* Loader canvas */
+#loaderCanvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* Loader backdrop */
+.three-on #spinner { background: radial-gradient(circle at 50% 45%, #4a3512 0%, #221809 34%, #0d0c0b 72%) !important; }

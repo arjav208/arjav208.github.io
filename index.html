@@ -34,16 +34,16 @@
     <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
     <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css?v=11" rel="stylesheet">
+    <link href="css/bootstrap.min.css?v=15" rel="stylesheet">
     <!-- Template Stylesheet -->
-    <link href="css/style.css?v=11" rel="stylesheet">
+    <link href="css/style.css?v=15" rel="stylesheet">
     <!-- 3D theme: only when motion is allowed and WebGL works; set early to avoid a flash -->
     <script>
         if (!matchMedia('(prefers-reduced-motion: reduce)').matches && document.createElement('canvas').getContext('webgl2')) {
             document.documentElement.classList.add('three-on');
         }
     </script>
-    <script type="module" src="js/scroll3d.js?v=11" onerror="document.documentElement.classList.remove('three-on')"></script>
+    <script type="module" src="js/scroll3d.js?v=15" onerror="document.documentElement.classList.remove('three-on')"></script>
 </head>
 
 <body>
@@ -499,7 +499,7 @@
     <!-- Projects -->
     <div class="container-xxl section" id="project">
         <div class="container">
-            <div class="row g-4 mb-4 align-items-end reveal stage3d" data-shape="grid">
+            <div class="row g-4 mb-4 align-items-end reveal">
                 <div class="col-lg-8">
                     <span class="section-eyebrow">Selected work</span>
                     <h2 class="section-title mb-2">Featured <span class="hl">Projects</span></h2>
@@ -511,7 +511,7 @@
                     </button>
                 </div>
             </div>
-            <div class="portfolio-carousel owl-carousel" role="region" aria-roledescription="carousel" aria-label="Featured iOS projects">
+            <div class="portfolio-carousel">
                 <!-- LNB -->
                 <div class="portfolio-item" data-category="sports" data-metric="54K+ downloads">
                     <div class="portfolio-img">
@@ -923,8 +923,9 @@
     <script src="lib/easing/easing.min.js" defer></script>
     <script src="lib/owlcarousel/owl.carousel.min.js" defer></script>
     <script src="lib/lightbox/js/lightbox.min.js" defer></script>
-    <script src="js/main.js?v=11" defer></script>
-    <script src="js/ui.js?v=11" defer></script>
+    <script src="js/main.js?v=15" defer></script>
+    <script src="js/tunnel.js?v=15" defer></script>
+    <script src="js/ui.js?v=15" defer></script>
     <script>
         const copyCvButton = document.getElementById("copyCvLink");
         const copyCvStatus = document.getElementById("copyCvStatus");

@@ -3303,3 +3303,104 @@
 .skip-link { position: fixed; top: .5rem; left: .5rem; z-index: 100000; padding: .6rem 1rem; border-radius: .5rem; font-weight: 700; color: #151412; background: #FFC448; translate: 0 -200%; }
 .skip-link:focus { translate: 0 0; color: #151412; }
 .impact-source a, .impact-source a:hover { color: inherit; font-weight: 700; text-decoration: underline; }
+
+/* Projects: card tunnel */
+.portfolio-carousel:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.5rem; }
+.tunnel { position: relative; display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); align-items: center; gap: 1.75rem; min-height: 35rem; padding: 2rem; overflow: hidden; border-radius: 1.5rem; border: 1px solid rgba(233, 174, 59, .2); background: #0b0a09; color: #FFFFFF; isolation: isolate; }
+.tunnel-view { position: absolute; inset: 0; z-index: -1; overflow: hidden; perspective: 900px; }
+.tunnel-view::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateZ(0); background: radial-gradient(ellipse at 40% 50%, rgba(11, 10, 9, .1) 20%, rgba(11, 10, 9, .85) 85%); }
+.tunnel-wall, .tunnel-sway { position: absolute; top: 50%; left: 50%; transform-style: preserve-3d; }
+.tunnel-wall { transform: translateZ(900px) rotateY(var(--turn, 0deg)); transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+.tunnel-tile { position: absolute; top: -5rem; left: -7.75rem; width: 15.5rem; height: 10rem; overflow: hidden; border-radius: .5rem; cursor: pointer; background: #1c1a17; transform: rotateY(var(--a)) translateZ(-1100px) translateY(calc(var(--row) * 11rem)); }
+.tunnel-tile img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; opacity: .5; transition: opacity .4s ease; }
+.tunnel-tile span { position: absolute; bottom: 0; left: 0; right: 0; padding: 1.2rem .6rem .4rem; font-size: .8rem; font-weight: 700; background: linear-gradient(transparent, rgba(0, 0, 0, .85)); }
+.tunnel-tile:hover img, .tunnel-tile.on img { opacity: 1; }
+.tunnel-tile.on { outline: 3px solid #FFC448; }
+.tunnel.live .tunnel-sway { animation: tunnel-sway 26s ease-in-out infinite alternate; }
+@keyframes tunnel-sway { from { transform: rotateY(-7deg); } to { transform: rotateY(7deg); } }
+
+.tunnel-feature { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; width: 100%; aspect-ratio: 16 / 10; padding: 0; overflow: hidden; border: 0; border-radius: 1rem; background: #151412; color: #FFFFFF; text-align: left; box-shadow: 0 40px 70px -30px #000000; }
+.tunnel-feature:focus-visible, .tunnel button:focus-visible, .tunnel a:focus-visible { outline: 3px solid #FFC448; outline-offset: 3px; }
+.tunnel-backdrop { position: absolute; inset: -10%; background-size: cover; background-position: center; filter: blur(28px) brightness(.45); }
+.tunnel-copy { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: .6rem; min-width: 0; padding: 1.5rem; }
+.tunnel-kicker { font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #FFC448; }
+.tunnel-name { font-size: clamp(1.4rem, 3vw, 2.4rem); font-weight: 800; line-height: 1.1; }
+.tunnel-metric { padding: .25rem .7rem; border-radius: 1rem; font-size: .75rem; font-weight: 800; background: #FFC448; color: #151412; }
+.tunnel-art { position: relative; height: 100%; width: auto; min-height: 0; aspect-ratio: 4 / 5; object-fit: contain; grid-row: 1; grid-column: 2; }
+.tunnel-slats { position: absolute; inset: 0; display: flex; pointer-events: none; }
+.tunnel-slats i { flex: 1; background: #151412; transform: scaleX(0); }
+.tunnel-feature.swap .tunnel-slats i { animation: tunnel-slat .6s cubic-bezier(.6, 0, .2, 1) calc(var(--i) * 45ms) backwards; }
+@keyframes tunnel-slat { from { transform: scaleX(1.02); } to { transform: scaleX(0); } }
+
+.tunnel-side { align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; min-width: 0; text-align: right; }
+.tunnel-index { margin: 0; padding: 0; list-style: none; min-height: 11.5rem; }
+.tunnel-index button { padding: .1rem 0; border: 0; background: none; font-size: .85rem; color: rgba(255, 255, 255, .65); text-shadow: 0 1px 6px #000000; }
+.tunnel-index button:hover { color: #FFFFFF; }
+.tunnel-index button[aria-current="true"] { color: #FFC448; font-weight: 800; }
+.tunnel-caption { text-shadow: 0 1px 8px #000000; }
+.tunnel-caption h3 { margin: 0 0 .25rem; font-size: 1.5rem; font-weight: 800; color: #FFFFFF; }
+.tunnel-count { margin: 0 0 .5rem; font-size: .8rem; letter-spacing: .15em; color: rgba(255, 255, 255, .7); }
+.tunnel-category { margin: 0 0 .5rem; font-size: .85rem; font-weight: 700; color: #FFC448; }
+.tunnel-text { min-height: 4.5em; margin: 0 0 1rem; font-size: .9rem; color: rgba(255, 255, 255, .85); }
+.tunnel-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: .6rem; }
+.tunnel-arrow { width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .35); background: rgba(0, 0, 0, .4); color: #FFFFFF; }
+.tunnel-arrow:hover { background: #FFC448; border-color: #FFC448; color: #151412; }
+.tunnel-cta { padding: .6rem 1.1rem; border-radius: 2rem; font-size: .85rem; font-weight: 800; background: #FFC448; color: #151412; text-shadow: none; }
+.tunnel-cta:hover { color: #151412; background: #FFE29A; }
+.tunnel-note { font-size: .8rem; font-style: italic; color: rgba(255, 255, 255, .75); }
+
+@media (max-width: 991.98px) {
+    .tunnel { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding: 4rem 1rem 1.25rem; }
+    .tunnel-side { text-align: left; }
+    .tunnel-index { display: none; }
+    .tunnel-actions { justify-content: flex-start; }
+}
+@media (max-width: 575.98px) {
+    .tunnel-feature { aspect-ratio: 4 / 5; grid-template-columns: minmax(0, 1fr); }
+    .tunnel-art { grid-column: 1; width: 100%; }
+    .tunnel-copy { grid-column: 1; grid-row: 1; z-index: 1; background: linear-gradient(transparent 60%, rgba(0, 0, 0, .9)); }
+    .tunnel-name { font-size: 1.35rem; }
+}
+@media (prefers-reduced-motion: reduce) { .tunnel-wall { transition: none; } .tunnel.live .tunnel-sway, .tunnel-feature.swap .tunnel-slats i { animation: none; } }
+
+/* Card tunnel, enhanced: full width, deeper wall, mouse lean, reflection, progress */
+html, body { overflow-x: clip; }
+.tunnel { --mx: 0; --my: 0; width: 100vw; margin-left: calc(50% - 50vw); min-height: clamp(36rem, 86vh, 46rem); padding: 3rem max(1.5rem, calc((100vw - 82rem) / 2)) 4rem; border-width: 1px 0; border-radius: 0; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 3rem; }
+.tunnel-view::after { background: radial-gradient(ellipse at 50% 45%, transparent 35%, rgba(11, 10, 9, .9) 92%), linear-gradient(90deg, transparent 55%, rgba(11, 10, 9, .75)); }
+.tunnel-wall { transform: translateZ(900px) rotateX(calc(var(--my) * 3deg)) rotateY(calc(var(--turn, 0deg) - var(--mx) * 7deg)); transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
+.tunnel-tile { top: -4.25rem; left: -6.5rem; width: 13rem; height: 8.5rem; transform: rotateY(var(--a)) translateZ(-1100px) translateY(calc(var(--row) * 9.4rem)); box-shadow: 0 0 0 1px rgba(255, 255, 255, .1); opacity: 0; }
+.tunnel.seen .tunnel-tile { opacity: 1; animation: tunnel-tile-in .9s ease calc(var(--col) * 70ms) backwards; }
+@keyframes tunnel-tile-in { from { opacity: 0; filter: brightness(3); } to { opacity: 1; filter: brightness(1); } }
+.tunnel-tile img { opacity: .72; }
+.tunnel-tile.on { box-shadow: 0 0 2rem rgba(255, 196, 72, .7); }
+.tunnel-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 26%; z-index: -1; background: radial-gradient(ellipse 45% 70% at 38% 20%, rgba(233, 174, 59, .28), transparent 70%), linear-gradient(transparent, #0b0a09 55%); }
+.tunnel-feature { transform: perspective(1400px) rotateY(calc(5deg + var(--mx) * 5deg)) rotateX(calc(var(--my) * -4deg)); transition: transform .35s ease-out, box-shadow .35s ease; box-shadow: 0 0 0 1px rgba(255, 196, 72, .35), 0 40px 80px -30px #000000; -webkit-box-reflect: below .5rem linear-gradient(transparent 72%, rgba(0, 0, 0, .28)); }
+.tunnel-feature:hover { box-shadow: 0 0 0 2px #FFC448, 0 40px 90px -25px rgba(233, 174, 59, .55); }
+.tunnel-art { transition: scale .5s ease; }
+.tunnel-feature:hover .tunnel-art { scale: 1.04; }
+.tunnel-caption h3 { font-size: clamp(1.8rem, 3vw, 2.8rem); line-height: 1.12; }
+.tunnel-count { font-size: 1rem; }
+.tunnel-caption.swap > * { animation: tunnel-rise .6s cubic-bezier(.2, .8, .2, 1) backwards; }
+.tunnel-caption.swap > h3 { animation-delay: 80ms; }
+.tunnel-caption.swap > .tunnel-category { animation-delay: 140ms; }
+.tunnel-caption.swap > .tunnel-text { animation-delay: 200ms; }
+.tunnel-caption.swap > .tunnel-actions { animation: none; }
+@keyframes tunnel-rise { from { opacity: 0; translate: 0 1.2rem; } }
+.tunnel-progress { position: absolute; left: max(1.5rem, calc((100vw - 82rem) / 2)); right: max(1.5rem, calc((100vw - 82rem) / 2)); bottom: 1.25rem; height: 3px; overflow: hidden; border-radius: 3px; background: rgba(255, 255, 255, .14); }
+.tunnel-progress span { display: block; height: 100%; background: #FFC448; transform-origin: left; animation: tunnel-progress 2s linear forwards; animation-play-state: paused; }
+.tunnel.live .tunnel-progress span { animation-play-state: running; }
+.tunnel.live:focus-within .tunnel-progress span, body.modal-open .tunnel.live .tunnel-progress span { animation-play-state: paused; }
+@media (hover: hover) { .tunnel.live:hover .tunnel-progress span { animation-play-state: paused; } }
+@keyframes tunnel-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (max-width: 991.98px) {
+    .tunnel { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 1.5rem; padding: 4rem 1rem 3rem; }
+    .tunnel-feature { transform: none; }
+    .tunnel-caption h3 { font-size: 1.6rem; }
+}
+@media (prefers-reduced-motion: reduce) { .tunnel.seen .tunnel-tile, .tunnel-caption.swap > *, .tunnel-progress span { animation: none; } .tunnel-feature { transform: none; } .tunnel-progress { display: none; } }
+/* keep the caption readable over the bright wall */
+.tunnel-caption { position: relative; isolation: isolate; }
+.tunnel-caption::before { content: ""; position: absolute; inset: -2rem -2.5rem -1.5rem -3rem; z-index: -1; background: radial-gradient(closest-side, rgba(11, 10, 9, .96) 55%, rgba(11, 10, 9, 0)); transform: scale(1.25); }
+@media (max-width: 991.98px) { .tunnel-caption::before { inset: -1rem -1rem -1.5rem; transform: none; background: linear-gradient(transparent, rgba(11, 10, 9, .92) 18%); } }
+.tunnel-feature.swap .tunnel-slats i { animation-duration: .35s; animation-delay: calc(var(--i) * 25ms); }
+.tunnel-caption.swap > * { animation-duration: .35s; }

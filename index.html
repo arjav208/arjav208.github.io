@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://code.jquery.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
     <title>Arjav Prajapati · Senior iOS Developer</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta name="description" content="Senior iOS Developer with 4.8+ years of experience building Swift, UIKit, and SwiftUI apps, scalable architecture, API integrations, and reliable production releases.">
@@ -27,23 +28,17 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous" rel="stylesheet">
     <!-- Libraries Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet">
     <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css?v=15" rel="stylesheet">
     <!-- Template Stylesheet -->
-    <link href="css/style.css?v=15" rel="stylesheet">
+    <link href="css/style.css?v=23" rel="stylesheet">
     <!-- 3D theme: only when motion is allowed and WebGL works; set early to avoid a flash -->
-    <script>
-        if (!matchMedia('(prefers-reduced-motion: reduce)').matches && document.createElement('canvas').getContext('webgl2')) {
-            document.documentElement.classList.add('three-on');
-        }
-    </script>
-    <script type="module" src="js/scroll3d.js?v=15" onerror="document.documentElement.classList.remove('three-on')"></script>
+    <script src="js/three-check.js?v=1"></script>
+    <script type="module" src="js/scroll3d.js?v=15"></script>
 </head>
 
 <body>
@@ -864,8 +859,8 @@
                 <div class="col-lg-5 reveal contact-left" style="--d:50ms">
                     <ul class="contact-list">
                         <li><span class="contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span><div><small>Location</small><a class="contact-link" href="https://maps.google.com/?q=Ahmedabad%2C%20Gujarat%2C%20India" target="_blank" rel="noopener noreferrer" aria-label="Open Ahmedabad, Gujarat, India in Google Maps">Ahmedabad, Gujarat, India</a></div></li>
-                        <li><span class="contact-icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></span><div><small>Call</small><a class="contact-link" href="tel:+919586415173">+91 9586415173</a></div></li>
-                        <li><span class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span><div><small>Mail</small><a class="contact-link" href="mailto:arjav.devios@gmail.com">arjav.devios@gmail.com</a></div></li>
+                        <li><span class="contact-icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></span><div><small>Call</small><a class="contact-link" href="#contact" data-reveal="tel" data-k="MzcxNTE0Njg1OTE5Kw==">Click to show number</a></div></li>
+                        <li><span class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span><div><small>Mail</small><a class="contact-link" href="#contact" data-reveal="mailto" data-k="bW9jLmxpYW1nQHNvaXZlZC52YWpyYQ==">Click to show email</a></div></li>
                     </ul>
                     <div class="contact-social">
                         <a href="https://www.linkedin.com/in/arjav-prajapati-3535a2181/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
@@ -882,7 +877,7 @@
                 </div>
                 <div class="col-lg-7 reveal" style="--d:150ms">
                     <div class="contact-card h-100">
-                        <p class="mb-4 text-muted">If you’re hiring for an iOS role or would like to discuss a product, send a message below. Your email app will open a draft addressed to <a href="mailto:arjav.devios@gmail.com">arjav.devios@gmail.com</a>.</p>
+                        <p class="mb-4 text-muted">If you’re hiring for an iOS role or would like to discuss a product, send a message below. Your email app will open a draft addressed to me.</p>
                         <form id="contactForm">
                             <div class="row g-3">
                                 <div class="col-md-6"><div class="form-floating"><input type="text" class="form-control" id="name" placeholder="Name" required><label for="name">Name</label></div></div>
@@ -900,14 +895,14 @@
 
     </main>
     <!-- Footer -->
-    <div class="container-fluid bg-dark text-white py-4">
+    <div class="container-fluid bg-dark text-white py-4 site-foot">
         <div class="container">
             <div class="row">
                 <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                    &copy; <a class="border-bottom text-secondary" href="index.html#home">Arjav Prajapati</a>, Senior iOS Developer.
+                    &copy; <a class="foot-name" href="index.html#home">Arjav Prajapati</a>, Senior iOS Developer.
                 </div>
                 <div class="col-md-6 text-center text-md-end">
-                    Designed with <i class="fa fa-heart text-danger" aria-hidden="true"></i> and attention to detail.
+                    Designed with <i class="fa fa-heart text-danger foot-heart" aria-hidden="true"></i> and <span class="foot-mark">attention to detail</span>.
                 </div>
             </div>
         </div>
@@ -917,42 +912,17 @@
     <a href="#home" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
 
     <!-- Scripts -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs" crossorigin="anonymous" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
     <script src="lib/wow/wow.min.js" defer></script>
     <script src="lib/easing/easing.min.js" defer></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js" defer></script>
     <script src="lib/lightbox/js/lightbox.min.js" defer></script>
     <script src="js/main.js?v=15" defer></script>
     <script src="js/tunnel.js?v=15" defer></script>
     <script src="js/ui.js?v=15" defer></script>
-    <script>
-        const copyCvButton = document.getElementById("copyCvLink");
-        const copyCvStatus = document.getElementById("copyCvStatus");
-        copyCvButton.addEventListener("click", async function() {
-            try {
-                const cvUrl = new URL(copyCvButton.dataset.cvUrl, window.location.href).href;
-                await navigator.clipboard.writeText(cvUrl);
-                copyCvStatus.textContent = "CV link copied to clipboard.";
-            } catch (error) {
-                console.error("Unable to copy the CV link.", error);
-                copyCvStatus.textContent = "Unable to copy the CV link. Check clipboard permissions and try again.";
-            }
-        });
-
-        document.getElementById("contactForm").addEventListener("submit", function(e) {
-            e.preventDefault();
-            const name = document.getElementById("name").value.trim();
-            const email = document.getElementById("email").value.trim();
-            const subject = document.getElementById("subject").value.trim();
-            const message = document.getElementById("message").value.trim();
-            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-                alert("Please enter a valid email address.");
-                return;
-            }
-            window.location.href = `mailto:arjav.devios@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
-        });
-    </script>
+    <script src="js/no-copy.js?v=1" defer></script>
+    <script src="js/scroll-fx.js?v=5" defer></script>
+    <script src="js/contact.js?v=3" defer></script>
 </body>
 
 </html>

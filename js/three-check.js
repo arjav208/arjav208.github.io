@@ -10,3 +10,11 @@
         if (e.target && e.target.src && e.target.src.indexOf('scroll3d.js') > -1) { root.classList.remove('three-on'); }
     }, true);
 })();
+
+// If another site shows this page inside a frame, hide it and move the visitor to the real page
+(function () {
+    "use strict";
+    if (window.self === window.top) { return; }
+    document.documentElement.style.display = 'none';
+    try { window.top.location.href = window.location.href; } catch (e) { /* the frame forbids it: stay hidden */ }
+})();

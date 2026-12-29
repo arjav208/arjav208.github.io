@@ -113,3 +113,30 @@
         entries.forEach(function (entry) { foot.classList.toggle('lit', entry.isIntersecting); });
     }, { threshold: 0.35 }).observe(foot);
 })();
+
+// Signature name: letters rise into place one by one, surname in moving gold
+(function () {
+    "use strict";
+    var title = document.querySelector('.hero h1.hero-title');
+    if (!title) { return; }
+    var name = title.textContent.trim();
+    title.setAttribute('aria-label', name);
+    title.textContent = '';
+    var n = 0;
+    name.split(' ').forEach(function (word, w) {
+        var box = document.createElement('span');
+        box.className = w ? 'name-word name-last' : 'name-word';
+        box.setAttribute('aria-hidden', 'true');
+        word.split('').forEach(function (letter) {
+            var el = document.createElement('span');
+            el.textContent = letter;
+            el.style.setProperty('--i', n++);
+            box.appendChild(el);
+        });
+        if (w) { title.appendChild(document.createTextNode(' ')); }
+        title.appendChild(box);
+    });
+    title.classList.add('name-fx');
+    var start = function () { setTimeout(function () { title.classList.add('name-in'); }, 350); };
+    if (document.readyState === 'complete') { start(); } else { window.addEventListener('load', start); }
+})();

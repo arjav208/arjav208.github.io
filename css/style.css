@@ -3481,3 +3481,21 @@ img, a { -webkit-user-drag: none; }
 @keyframes reveal-wiggle { 0%, 60%, 100% { rotate: 0deg; } 68%, 84% { rotate: -18deg; } 76%, 92% { rotate: 18deg; } }
 @keyframes reveal-in { from { opacity: 0; filter: blur(8px); translate: 0 8px; } }
 @media (prefers-reduced-motion: reduce) { .reveal-card::before, .reveal-card .pill, .reveal-card .contact-icon i { animation: none !important; } .reveal-card::before { opacity: .6; } }
+
+/* Signature hero name and role */
+.hero h1.hero-title.name-fx { position: relative; background: none; -webkit-text-fill-color: currentColor; color: var(--dark); letter-spacing: -.02em; padding-bottom: .22em; perspective: 600px; }
+.three-on .hero h1.hero-title.name-fx { color: #FFFFFF; }
+.name-fx .name-word { display: inline-block; white-space: nowrap; }
+.name-fx .name-word > span { display: inline-block; opacity: 0; translate: 0 .55em; transform: rotateX(-85deg); transform-origin: bottom; transition: opacity .5s ease, translate .7s cubic-bezier(.2, 1.5, .4, 1), transform .7s cubic-bezier(.2, 1.5, .4, 1); transition-delay: calc(var(--i) * 55ms); }
+.name-fx.name-in .name-word > span { opacity: 1; translate: 0 0; transform: none; }
+.name-fx .name-last > span { background: linear-gradient(105deg, #C8891B 35%, #FFD97A 50%, #C8891B 65%) 0 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: foot-shine 3.5s linear infinite; animation-delay: calc(var(--i) * 90ms); }
+.name-fx::after { content: ""; position: absolute; left: 0; bottom: 0; width: 0; height: 4px; border-radius: 4px; background: linear-gradient(90deg, #FFC448, rgba(255, 196, 72, 0)); transition: width 1s cubic-bezier(.6, 0, .2, 1) .9s; }
+.name-fx.name-in::after { width: min(100%, 24rem); }
+.hero .hero-role { display: flex; align-items: center; gap: .75rem; text-transform: uppercase; letter-spacing: .22em; font-size: 1.05rem; font-weight: 700; }
+.hero .hero-role::before { content: ""; flex: none; width: 2.5rem; height: 2px; background: currentColor; }
+@media (max-width: 575.98px) { .hero .hero-role { font-size: .9rem; letter-spacing: .16em; } }
+@media (prefers-reduced-motion: reduce) { .name-fx .name-word > span { opacity: 1; translate: 0 0; transform: none; transition: none; } .name-fx .name-last > span { animation: none; } .name-fx::after { width: min(100%, 24rem); transition: none; } }
+
+/* Hero name and job title in plain white on the dark theme */
+.three-on .hero .name-fx .name-last > span { background: none; -webkit-text-fill-color: #FFFFFF; color: #FFFFFF; animation: none; }
+.three-on .hero .hero-role { color: #FFFFFF; }
